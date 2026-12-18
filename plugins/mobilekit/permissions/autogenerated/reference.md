@@ -10,8 +10,12 @@ Everything the app's screens need from the native side
 - `allow-set-system-bars`
 - `allow-keep-awake`
 - `allow-set-audio-mode`
-- `allow-check-permissions`
-- `allow-request-permissions`
+- `allow-start-playback`
+- `allow-update-playback`
+- `allow-stop-playback`
+- `allow-next-alarm`
+- `allow-set-brightness`
+- `allow-ask-notifications`
 
 ## Permission Table
 
@@ -25,12 +29,12 @@ Everything the app's screens need from the native side
 <tr>
 <td>
 
-`mobilekit:allow-check-permissions`
+`mobilekit:allow-ask-notifications`
 
 </td>
 <td>
 
-Enables the check_permissions command without any pre-configured scope.
+Enables the ask_notifications command without any pre-configured scope.
 
 </td>
 </tr>
@@ -38,12 +42,12 @@ Enables the check_permissions command without any pre-configured scope.
 <tr>
 <td>
 
-`mobilekit:deny-check-permissions`
+`mobilekit:deny-ask-notifications`
 
 </td>
 <td>
 
-Denies the check_permissions command without any pre-configured scope.
+Denies the ask_notifications command without any pre-configured scope.
 
 </td>
 </tr>
@@ -129,12 +133,12 @@ Denies the keep_awake command without any pre-configured scope.
 <tr>
 <td>
 
-`mobilekit:allow-request-permissions`
+`mobilekit:allow-next-alarm`
 
 </td>
 <td>
 
-Enables the request_permissions command without any pre-configured scope.
+Enables the next_alarm command without any pre-configured scope.
 
 </td>
 </tr>
@@ -142,12 +146,12 @@ Enables the request_permissions command without any pre-configured scope.
 <tr>
 <td>
 
-`mobilekit:deny-request-permissions`
+`mobilekit:deny-next-alarm`
 
 </td>
 <td>
 
-Denies the request_permissions command without any pre-configured scope.
+Denies the next_alarm command without any pre-configured scope.
 
 </td>
 </tr>
@@ -174,6 +178,32 @@ Enables the set_audio_mode command without any pre-configured scope.
 <td>
 
 Denies the set_audio_mode command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-set-brightness`
+
+</td>
+<td>
+
+Enables the set_brightness command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-set-brightness`
+
+</td>
+<td>
+
+Denies the set_brightness command without any pre-configured scope.
 
 </td>
 </tr>
@@ -226,6 +256,84 @@ Enables the show_banner command without any pre-configured scope.
 <td>
 
 Denies the show_banner command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-start-playback`
+
+</td>
+<td>
+
+Enables the start_playback command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-start-playback`
+
+</td>
+<td>
+
+Denies the start_playback command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-stop-playback`
+
+</td>
+<td>
+
+Enables the stop_playback command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-stop-playback`
+
+</td>
+<td>
+
+Denies the stop_playback command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-update-playback`
+
+</td>
+<td>
+
+Enables the update_playback command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-update-playback`
+
+</td>
+<td>
+
+Denies the update_playback command without any pre-configured scope.
 
 </td>
 </tr>

@@ -295,16 +295,16 @@
       "type": "string",
       "oneOf": [
         {
-          "description": "Enables the check_permissions command without any pre-configured scope.",
+          "description": "Enables the ask_notifications command without any pre-configured scope.",
           "type": "string",
-          "const": "allow-check-permissions",
-          "markdownDescription": "Enables the check_permissions command without any pre-configured scope."
+          "const": "allow-ask-notifications",
+          "markdownDescription": "Enables the ask_notifications command without any pre-configured scope."
         },
         {
-          "description": "Denies the check_permissions command without any pre-configured scope.",
+          "description": "Denies the ask_notifications command without any pre-configured scope.",
           "type": "string",
-          "const": "deny-check-permissions",
-          "markdownDescription": "Denies the check_permissions command without any pre-configured scope."
+          "const": "deny-ask-notifications",
+          "markdownDescription": "Denies the ask_notifications command without any pre-configured scope."
         },
         {
           "description": "Enables the get_layout command without any pre-configured scope.",
@@ -343,16 +343,16 @@
           "markdownDescription": "Denies the keep_awake command without any pre-configured scope."
         },
         {
-          "description": "Enables the request_permissions command without any pre-configured scope.",
+          "description": "Enables the next_alarm command without any pre-configured scope.",
           "type": "string",
-          "const": "allow-request-permissions",
-          "markdownDescription": "Enables the request_permissions command without any pre-configured scope."
+          "const": "allow-next-alarm",
+          "markdownDescription": "Enables the next_alarm command without any pre-configured scope."
         },
         {
-          "description": "Denies the request_permissions command without any pre-configured scope.",
+          "description": "Denies the next_alarm command without any pre-configured scope.",
           "type": "string",
-          "const": "deny-request-permissions",
-          "markdownDescription": "Denies the request_permissions command without any pre-configured scope."
+          "const": "deny-next-alarm",
+          "markdownDescription": "Denies the next_alarm command without any pre-configured scope."
         },
         {
           "description": "Enables the set_audio_mode command without any pre-configured scope.",
@@ -365,6 +365,18 @@
           "type": "string",
           "const": "deny-set-audio-mode",
           "markdownDescription": "Denies the set_audio_mode command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the set_brightness command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-set-brightness",
+          "markdownDescription": "Enables the set_brightness command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the set_brightness command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-set-brightness",
+          "markdownDescription": "Denies the set_brightness command without any pre-configured scope."
         },
         {
           "description": "Enables the set_system_bars command without any pre-configured scope.",
@@ -391,10 +403,46 @@
           "markdownDescription": "Denies the show_banner command without any pre-configured scope."
         },
         {
-          "description": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-set-audio-mode`\n- `allow-check-permissions`\n- `allow-request-permissions`",
+          "description": "Enables the start_playback command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-start-playback",
+          "markdownDescription": "Enables the start_playback command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the start_playback command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-start-playback",
+          "markdownDescription": "Denies the start_playback command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the stop_playback command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-stop-playback",
+          "markdownDescription": "Enables the stop_playback command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the stop_playback command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-stop-playback",
+          "markdownDescription": "Denies the stop_playback command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the update_playback command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-update-playback",
+          "markdownDescription": "Enables the update_playback command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the update_playback command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-update-playback",
+          "markdownDescription": "Denies the update_playback command without any pre-configured scope."
+        },
+        {
+          "description": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-set-audio-mode`\n- `allow-start-playback`\n- `allow-update-playback`\n- `allow-stop-playback`\n- `allow-next-alarm`\n- `allow-set-brightness`\n- `allow-ask-notifications`",
           "type": "string",
           "const": "default",
-          "markdownDescription": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-set-audio-mode`\n- `allow-check-permissions`\n- `allow-request-permissions`"
+          "markdownDescription": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-set-audio-mode`\n- `allow-start-playback`\n- `allow-update-playback`\n- `allow-stop-playback`\n- `allow-next-alarm`\n- `allow-set-brightness`\n- `allow-ask-notifications`"
         }
       ]
     }
