@@ -1,0 +1,12 @@
+[package]
+name = "lull-core"
+version = "1.0.0"
+edition = "2021"
+description = "Sound engine for Lull: generated sleep sounds, mixer and sleep timer"
+license = "MIT"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"

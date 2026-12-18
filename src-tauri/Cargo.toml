@@ -1,0 +1,45 @@
+[package]
+name = "lull"
+version = "0.1.0"
+description = "Lull: sleep sounds"
+authors = ["Anurag"]
+edition = "2021"
+license = "MIT"
+
+[lib]
+# The `_lib` suffix keeps the lib name distinct from the bin name (a Windows quirk).
+name = "lull_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+lull-core = { path = "../crates/lull-core" }
+tauri-plugin-mobilekit = { path = "../plugins/mobilekit" }
+cpal = "0.18"
+crossbeam-channel = "0.5"
+log = "0.4"
+
+# Test (debug) builds: optimised and without debug info, so the APK stays small
+# and the audio code runs at full speed.
+[profile.dev]
+debug = false
+strip = "debuginfo"
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.dev.package.lull-core]
+opt-level = 3
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true
