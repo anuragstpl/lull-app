@@ -26,8 +26,31 @@ calm() {
     if grep -q "isn't responding" "$OUT/ui-last.xml" 2>/dev/null; then tap_text "Wait" 1; sleep 2; else return 0; fi
   done
 }
-# Lull's screen is a WebView, so its buttons are tapped by position (CSS px x 2.625).
-tap_at() { calm; front; echo "tap $3 at $1,$2"; adb shell input tap "$1" "$2"; }
+# Lull's screen is a WebView: ask the page where an element is (over Chrome DevTools,
+# debug build only) and tap its centre for real, so the recording shows the touch.
+devtools() {
+  PID=$(adb shell pidof "$PKG" | tr -d '\r')
+  SOCK=$(adb shell cat /proc/net/unix | grep -o "webview_devtools_remote_$PID" | head -1)
+  adb forward --remove-all >/dev/null 2>&1; adb forward tcp:9222 "localabstract:$SOCK" >/dev/null
+  echo "devtools pid=$PID sock=$SOCK"
+}
+js() { python3 "$HERE/cdp.py" "$1"; }
+# $1: a CSS selector, or text:<label> for the first button whose text starts with <label>.
+tap_el() {
+  calm; front
+  local q="$1" expr
+  if [[ "$q" == text:* ]]; then
+    expr="[...document.querySelectorAll('button')].find(b=>b.offsetParent&&b.innerText.trim().startsWith('${q#text:}'))"
+  else
+    expr="document.querySelector('$q')"
+  fi
+  local xy
+  xy=$(js "(()=>{const e=$expr; if(!e) return ''; e.scrollIntoView({block:'center'}); const r=e.getBoundingClientRect(); const d=devicePixelRatio; return Math.round((r.left+r.width/2)*d)+' '+Math.round((r.top+r.height/2)*d)})()" | tr -d '"')
+  if [ -z "$xy" ] || [ "$xy" = "null" ]; then echo "no element for $q"; return 1; fi
+  sleep 1
+  xy=$(js "(()=>{const e=$expr; const r=e.getBoundingClientRect(); const d=devicePixelRatio; return Math.round((r.left+r.width/2)*d)+' '+Math.round((r.top+r.height/2)*d)})()" | tr -d '"')
+  echo "tap $q at $xy"; adb shell input tap $xy
+}
 # Wait until Lull is the app on screen (launching on a cold emulator can take a while).
 front() {
   for _ in $(seq 1 30); do
@@ -54,11 +77,12 @@ adb shell screenrecord --bit-rate 8000000 --time-limit 120 /sdcard/fgs-demo.mp4 
 sleep 2
 adb shell am start -W -n "$PKG/.MainActivity"
 front
-sleep 15; calm; front; shot 01-launched
-tap_at 200 720 "Rain"; sleep 2
-tap_at 540 720 "Fan"; sleep 2
-tap_at 632 1500 "1 h"; sleep 2; shot 02-mix
-tap_at 540 1820 "Start sleeping"; sleep 3
+sleep 15; calm; front; devtools; shot 01-launched
+js "JSON.stringify({banner: getComputedStyle(document.documentElement).getPropertyValue('--banner'), top: getComputedStyle(document.documentElement).getPropertyValue('--top'), w: innerWidth, h: innerHeight, dpr: devicePixelRatio})" | tee "$OUT/layout.json"
+tap_el "text:Rain"; sleep 2
+tap_el "text:Fan"; sleep 2
+tap_el "text:1 h"; sleep 2; shot 02-mix
+tap_el "#start"; sleep 3
 tap_text "Allow" 1 || true
 sleep 5; shot 03-night
 adb shell dumpsys activity services "$PKG" > "$OUT/services-in-app.txt"
@@ -77,9 +101,10 @@ sleep 4; shot 07-stopped
 adb shell dumpsys activity services "$PKG" > "$OUT/services-after-stop.txt"
 adb shell cmd statusbar collapse; sleep 2
 adb shell am start -W -n "$PKG/.MainActivity" >/dev/null; sleep 5; shot 08-back-in-app
+devtools; js "JSON.stringify({night: !document.getElementById('night').hidden, mixer: !document.getElementById('mixer').hidden, now: document.getElementById('now-title').innerText})" | tee "$OUT/after-stop.json"
 sleep 2
 adb shell pkill -INT screenrecord || true
 sleep 4
 adb pull /sdcard/fgs-demo.mp4 "$OUT/fgs-demo.mp4"
-adb logcat -d -s MobileKit:* PlaybackService:* AndroidRuntime:E RustStdoutStderr:* > "$OUT/logcat.txt" 2>/dev/null || true
+adb logcat -d -s MobileKit:* PlaybackService:* AndroidRuntime:E RustStdoutStderr:* Tauri/Console:* > "$OUT/logcat.txt" 2>/dev/null || true
 ls -la "$OUT"

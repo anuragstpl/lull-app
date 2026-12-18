@@ -41,6 +41,7 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - run: pip install websocket-client
 
       - name: Build APK for the emulator (x86_64, debug)
         run: npm run tauri android build -- --debug --apk --target x86_64
