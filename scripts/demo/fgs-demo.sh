@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Records Lull's background playback on an emulator, for Play's
+# foreground-service (media playback) declaration.
+set -u
+APK="$1"; OUT="${2:-demo-out}"
+PKG=com.anuragstpl.lull
+HERE="$(cd "$(dirname "$0")" && pwd)"
+mkdir -p "$OUT"
+shot() { adb exec-out screencap -p > "$OUT/$1.png"; }
+tap() {
+  for _ in 1 2 3 4 5 6; do
+    adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1
+    adb pull /sdcard/ui.xml "$OUT/ui-last.xml" >/dev/null 2>&1
+    if xy=$(python3 "$HERE/ui_find.py" "$OUT/ui-last.xml" "$1"); then
+      echo "tap '$1' at $xy"; adb shell input tap $xy; return 0
+    fi
+    sleep 2
+  done
+  echo "could not find '$1'"; cp "$OUT/ui-last.xml" "$OUT/ui-missing-$(echo "$1" | tr -c 'a-zA-Z0-9' _).xml"; return 1
+}
+
+adb shell settings put system screen_off_timeout 600000
+adb shell svc power stayon true
+adb shell input keyevent KEYCODE_WAKEUP
+adb shell wm dismiss-keyguard || true
+adb install -r -g "$APK"
+
+adb shell screenrecord --bit-rate 8000000 --time-limit 150 /sdcard/fgs-demo.mp4 &
+sleep 2
+adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null
+sleep 15; shot 01-launched
+tap "Rain"; sleep 2
+tap "Fan"; sleep 2
+tap "1 h"; sleep 2; shot 02-mix
+tap "Start sleeping"; sleep 4
+# Android 13+ asks for notifications the first time (pre-granted with -g, but just in case)
+tap "Allow" 2>/dev/null || true
+sleep 5; shot 03-night
+adb shell input keyevent KEYCODE_HOME; sleep 5; shot 04-home
+adb shell dumpsys activity services "$PKG" > "$OUT/services-while-playing.txt"
+adb shell cmd statusbar expand-notifications; sleep 5; shot 05-notification
+sleep 4
+tap "Stop"; sleep 4; shot 06-stopped
+adb shell dumpsys activity services "$PKG" > "$OUT/services-after-stop.txt"
+adb shell cmd statusbar collapse; sleep 2
+adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null; sleep 5; shot 07-back-in-app
+sleep 2
+adb shell pkill -INT screenrecord || true
+sleep 4
+adb pull /sdcard/fgs-demo.mp4 "$OUT/fgs-demo.mp4"
+adb logcat -d > "$OUT/logcat.txt" 2>/dev/null || true
+ls -la "$OUT"
