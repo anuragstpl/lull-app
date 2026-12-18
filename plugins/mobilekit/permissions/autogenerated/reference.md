@@ -16,6 +16,8 @@ Everything the app's screens need from the native side
 - `allow-next-alarm`
 - `allow-set-brightness`
 - `allow-ask-notifications`
+- `allow-register-listener`
+- `allow-remove-listener`
 
 ## Permission Table
 
@@ -178,6 +180,58 @@ Enables the next_alarm command without any pre-configured scope.
 <td>
 
 Denies the next_alarm command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-register-listener`
+
+</td>
+<td>
+
+Enables the register_listener command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-register-listener`
+
+</td>
+<td>
+
+Denies the register_listener command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:allow-remove-listener`
+
+</td>
+<td>
+
+Enables the remove_listener command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-remove-listener`
+
+</td>
+<td>
+
+Denies the remove_listener command without any pre-configured scope.
 
 </td>
 </tr>

@@ -13,4 +13,6 @@ permissions = [
   "allow-next-alarm",
   "allow-set-brightness",
   "allow-ask-notifications",
+  "allow-register-listener",
+  "allow-remove-listener",
 ]

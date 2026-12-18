@@ -15,6 +15,8 @@ const COMMANDS: &[&str] = &[
     "set_brightness",
     "ask_notifications",
     "consume_stop",
+    "register_listener",
+    "remove_listener",
 ];
 
 fn main() {
