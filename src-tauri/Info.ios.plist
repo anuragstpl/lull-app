@@ -8,7 +8,7 @@
   </array>
   <!-- AdMob app ID for Lull (iOS) -->
   <key>GADApplicationIdentifier</key>
-  <string>ca-app-pub-8720815874378650~1609215548</string>
+  <string>ca-app-pub-8720815874378650~5965419648</string>
   <key>SKAdNetworkItems</key>
   <array>
     <dict>
