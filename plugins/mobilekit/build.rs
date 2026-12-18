@@ -14,6 +14,7 @@ const COMMANDS: &[&str] = &[
     "next_alarm",
     "set_brightness",
     "ask_notifications",
+    "consume_stop",
 ];
 
 fn main() {

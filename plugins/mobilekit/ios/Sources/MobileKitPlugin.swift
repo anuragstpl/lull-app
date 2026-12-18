@@ -25,6 +25,10 @@ class BrightnessArgs: Decodable {
   let level: Double
 }
 
+struct StopPressed: Encodable {
+  let stop: Bool
+}
+
 struct NextAlarm: Encodable {
   let at: Double?
 }
@@ -145,6 +149,7 @@ class MobileKitPlugin: Plugin {
   @objc public func updatePlayback(_ invoke: Invoke) { invoke.resolve() }
   @objc public func stopPlayback(_ invoke: Invoke) { invoke.resolve() }
   @objc public func askNotifications(_ invoke: Invoke) { invoke.resolve() }
+  @objc public func consumeStop(_ invoke: Invoke) { invoke.resolve(StopPressed(stop: false)) }
 
   /// iOS does not let apps read the Clock app's alarms.
   @objc public func nextAlarm(_ invoke: Invoke) { invoke.resolve(NextAlarm(at: nil)) }

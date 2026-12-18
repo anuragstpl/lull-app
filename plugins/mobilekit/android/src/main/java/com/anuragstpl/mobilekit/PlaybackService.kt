@@ -31,6 +31,7 @@ class PlaybackService : Service() {
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         when (intent?.action) {
             ACTION_STOP_FROM_NOTIFICATION -> {
+                stopRequested = true
                 onStopPressed?.invoke()
                 finish()
                 return START_NOT_STICKY
@@ -122,6 +123,13 @@ class PlaybackService : Service() {
 
         /** Set by the plugin: tells the web screens that Stop was pressed. */
         var onStopPressed: (() -> Unit)? = null
+
+        /**
+         * Stop was pressed in the notification. The web screens may be paused while the app is
+         * in the background, so the sound engine (Rust) polls this through `consume_stop`.
+         */
+        @Volatile
+        var stopRequested = false
 
         fun start(context: Context, title: String, text: String) {
             val i = Intent(context, PlaybackService::class.java)

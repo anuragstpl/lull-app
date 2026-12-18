@@ -27,14 +27,14 @@ calm() {
   done
 }
 # Lull's screen is a WebView, so its buttons are tapped by position (CSS px x 2.625).
-tap_at() { echo "tap $3 at $1,$2"; adb shell input tap "$1" "$2"; }
+tap_at() { calm; echo "tap $3 at $1,$2"; adb shell input tap "$1" "$2"; }
 
 adb shell settings put system screen_off_timeout 600000
 adb shell svc power stayon true
 adb shell input keyevent KEYCODE_WAKEUP
 adb shell wm dismiss-keyguard || true
 adb install -r -g "$APK"
-sleep 25          # let the cold emulator settle
+sleep 60          # let the cold emulator settle
 calm
 adb shell input keyevent KEYCODE_HOME
 sleep 3
@@ -51,6 +51,7 @@ tap_at 540 1820 "Start sleeping"; sleep 3
 tap_text "Allow" 1 || true
 sleep 5; shot 03-night
 adb shell dumpsys activity services "$PKG" > "$OUT/services-in-app.txt"
+sleep 4; calm; shot 03b-night
 adb shell input keyevent KEYCODE_HOME; sleep 6; calm; shot 04-home
 adb shell dumpsys activity services "$PKG" > "$OUT/services-while-playing.txt"
 adb shell cmd statusbar expand-notifications; sleep 4; shot 05-shade

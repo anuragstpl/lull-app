@@ -265,6 +265,14 @@ fn control_loop<R: Runtime>(app: AppHandle<R>, rx: Receiver<Ctl>, me: Sender<Ctl
 
         if out.is_some() && last_emit.elapsed() >= Duration::from_millis(950) {
             last_emit = Instant::now();
+            // Stop pressed in the notification while the app is in the background.
+            if tauri_plugin_mobilekit::stop_requested(&app) {
+                out = None;
+                wanted.volumes.clear();
+                wanted.paused = false;
+                wanted.deadline = None;
+                pause_stream_at = None;
+            }
             emit(&app, &wanted, &out);
         }
     }

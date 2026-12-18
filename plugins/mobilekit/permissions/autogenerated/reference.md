@@ -55,6 +55,32 @@ Denies the ask_notifications command without any pre-configured scope.
 <tr>
 <td>
 
+`mobilekit:allow-consume-stop`
+
+</td>
+<td>
+
+Enables the consume_stop command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+`mobilekit:deny-consume-stop`
+
+</td>
+<td>
+
+Denies the consume_stop command without any pre-configured scope.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
 `mobilekit:allow-get-layout`
 
 </td>

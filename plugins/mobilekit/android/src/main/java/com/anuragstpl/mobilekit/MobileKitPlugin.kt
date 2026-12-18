@@ -211,6 +211,7 @@ class MobileKitPlugin(private val activity: Activity) : Plugin(activity) {
     @Command
     fun startPlayback(invoke: Invoke) {
         val args = invoke.parseArgs(PlaybackArgs::class.java)
+        PlaybackService.stopRequested = false
         try {
             PlaybackService.start(activity.applicationContext, args.title, args.text)
             invoke.resolve()
@@ -221,6 +222,14 @@ class MobileKitPlugin(private val activity: Activity) : Plugin(activity) {
 
     @Command
     fun updatePlayback(invoke: Invoke) = startPlayback(invoke)
+
+    /** Called by the sound engine: was Stop pressed in the notification since last asked? */
+    @Command
+    fun consumeStop(invoke: Invoke) {
+        val pressed = PlaybackService.stopRequested
+        PlaybackService.stopRequested = false
+        invoke.resolve(JSObject().apply { put("stop", pressed) })
+    }
 
     @Command
     fun stopPlayback(invoke: Invoke) {

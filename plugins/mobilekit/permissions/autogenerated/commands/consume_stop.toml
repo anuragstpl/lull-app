@@ -1,0 +1,13 @@
+# Automatically generated - DO NOT EDIT!
+
+"$schema" = "../../schemas/schema.json"
+
+[[permission]]
+identifier = "allow-consume-stop"
+description = "Enables the consume_stop command without any pre-configured scope."
+commands.allow = ["consume_stop"]
+
+[[permission]]
+identifier = "deny-consume-stop"
+description = "Denies the consume_stop command without any pre-configured scope."
+commands.deny = ["consume_stop"]
