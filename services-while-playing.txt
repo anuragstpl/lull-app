@@ -1,0 +1,59 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{19c71d5 u0 com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0}
+    intent={cmp=com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0}
+    packageName=com.anuragstpl.lull
+    processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+    baseDir=/data/app/~~qoICXACTOV3FYaCse18JHA==/com.google.android.webview-ZgUXt0J_H-QLnCWP3pq9UQ==/WebViewGoogle.apk
+    dataDir=/data/user/0/com.google.android.webview
+    app=ProcessRecord{1b6001 5979:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    isolationHostProc=ProcessRecord{1b6001 5979:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
+    allowUiJobScheduling=false
+    recentCallingPackage=com.anuragstpl.lull
+    recentCallingUid=10192
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: com.anuragstpl.lull; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0 (has extras) }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:37; startForegroundCount:0; bindFromPackage:null: isBindService:true]
+    createTime=-1m6s528ms startingBgTimeout=--
+    lastActivity=-1m5s413ms restartTime=-1m6s404ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{e575d60 CREATE}:
+      intent={cmp=com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0}
+      binder=android.os.BinderProxy@1e63219
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{a9d22de ProcessRecord{3677dac 5886:com.anuragstpl.lull/u0a192}}
+        Per-process Connections:
+          ConnectionRecord{55cc494 u0 CR WPRI com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:@97910e7 flags=0x80000021}
+          ConnectionRecord{c1c6cc7 u0 CR IMP com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:@9583e06 flags=0x80000041}
+    All Connections:
+      ConnectionRecord{c1c6cc7 u0 CR IMP com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:@9583e06 flags=0x80000041}
+      ConnectionRecord{55cc494 u0 CR WPRI com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:@97910e7 flags=0x80000021}
+
+  * ServiceRecord{294c5c8 u0 com.anuragstpl.lull/com.anuragstpl.mobilekit.PlaybackService}
+    intent={act=com.anuragstpl.mobilekit.START cmp=com.anuragstpl.lull/com.anuragstpl.mobilekit.PlaybackService}
+    packageName=com.anuragstpl.lull
+    processName=com.anuragstpl.lull
+    baseDir=/data/app/~~manoHyVzX84qkuFsKRBHTw==/com.anuragstpl.lull-CPl3hm4KJx9M5ghmMOaJGQ==/base.apk
+    dataDir=/data/user/0/com.anuragstpl.lull
+    app=ProcessRecord{3677dac 5886:com.anuragstpl.lull/u0a192}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
+    allowUiJobScheduling=true
+    recentCallingPackage=com.anuragstpl.lull
+    recentCallingUid=10192
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=1
+    infoAllowStartForeground=[callingPackage: com.anuragstpl.lull; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { act=com.anuragstpl.mobilekit.START cmp=com.anuragstpl.lull/com.anuragstpl.mobilekit.PlaybackService (has extras) }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:37; callerTargetSdkVersion:37; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+    isForeground=true foregroundId=7001 types=00000002 foregroundNoti=Notification(channel=playing shortcut=null contentView=null vibrate=null sound=null defaults=0x0 flags=0x6a color=0x00000000 category=transport groupKey=silent actions=1 vis=PUBLIC)
+    createTime=-42s906ms startingBgTimeout=--
+    lastActivity=-27s517ms restartTime=-42s905ms createdFromFg=true
+    startRequested=true delayedStop=false stopIfKilled=true callStart=true lastStartId=3
+ startCommandResult=2
+
+  Connection bindings to services:
+  * ConnectionRecord{c1c6cc7 u0 CR IMP com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:@9583e06 flags=0x80000041}
+    binding=AppBindRecord{a9d22de com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:com.anuragstpl.lull}
+    conn=android.os.BinderProxy@9583e06 flags=0x80000041
+  * ConnectionRecord{55cc494 u0 CR WPRI com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:@97910e7 flags=0x80000021}
+    binding=AppBindRecord{a9d22de com.anuragstpl.lull/org.chromium.content.app.SandboxedProcessService0:0:com.anuragstpl.lull}
+    conn=android.os.BinderProxy@97910e7 flags=0x80000021
