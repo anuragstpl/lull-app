@@ -27,7 +27,17 @@ calm() {
   done
 }
 # Lull's screen is a WebView, so its buttons are tapped by position (CSS px x 2.625).
-tap_at() { calm; echo "tap $3 at $1,$2"; adb shell input tap "$1" "$2"; }
+tap_at() { calm; front; echo "tap $3 at $1,$2"; adb shell input tap "$1" "$2"; }
+# Wait until Lull is the app on screen (launching on a cold emulator can take a while).
+front() {
+  for _ in $(seq 1 30); do
+    if adb shell dumpsys activity activities | grep -E "mResumedActivity|topResumedActivity" | grep -q "$PKG"; then return 0; fi
+    calm
+    adb shell am start -W -n "$PKG/.MainActivity" >/dev/null 2>&1
+    sleep 3
+  done
+  echo "Lull did not come to the front"; return 1
+}
 
 adb shell settings put system screen_off_timeout 600000
 adb shell svc power stayon true
@@ -42,8 +52,9 @@ calm
 
 adb shell screenrecord --bit-rate 8000000 --time-limit 120 /sdcard/fgs-demo.mp4 &
 sleep 2
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null
-sleep 12; calm; shot 01-launched
+adb shell am start -W -n "$PKG/.MainActivity"
+front
+sleep 15; calm; front; shot 01-launched
 tap_at 200 720 "Rain"; sleep 2
 tap_at 540 720 "Fan"; sleep 2
 tap_at 632 1500 "1 h"; sleep 2; shot 02-mix
@@ -65,7 +76,7 @@ tap_text "Stop" 4 || true
 sleep 4; shot 07-stopped
 adb shell dumpsys activity services "$PKG" > "$OUT/services-after-stop.txt"
 adb shell cmd statusbar collapse; sleep 2
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 >/dev/null; sleep 5; shot 08-back-in-app
+adb shell am start -W -n "$PKG/.MainActivity" >/dev/null; sleep 5; shot 08-back-in-app
 sleep 2
 adb shell pkill -INT screenrecord || true
 sleep 4
