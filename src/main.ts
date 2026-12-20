@@ -21,6 +21,7 @@ import {
 import { closeSheet, openSheet } from "./sheet";
 import { byId, PRESETS, SOUNDS, type SoundId } from "./sounds";
 import { load, save, type StopMode } from "./store";
+import { askIfDue, noteGoodMoment } from "./review";
 
 const state = load();
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
@@ -424,7 +425,19 @@ async function startSleeping(): Promise<void> {
   showNight(true);
 }
 
+/** Ask for a rating only in the daytime with nothing playing, never at bedtime. */
+function maybeAskForRating(): void {
+  const h = new Date().getHours();
+  if (!status.playing && !session && h >= 8 && h < 20) askIfDue(3);
+}
+
+/** A night of sleep sounds: 20 minutes or more counts toward asking for a rating. */
+function countNight(): void {
+  if (session && Date.now() - session.startedAt >= 20 * 60_000) noteGoodMoment();
+}
+
 function endSession(): void {
+  countNight();
   session = null;
   if (onNight) showNight(false);
   renderStart();
@@ -449,7 +462,10 @@ function updateService(force = false): void {
 }
 
 function onStatus(): void {
-  if (!status.playing && session) session = null;
+  if (!status.playing && session) {
+    countNight();
+    session = null;
+  }
   renderRows();
   renderStart();
   renderNight();
@@ -599,6 +615,7 @@ function wire(): void {
 
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) return;
+    maybeAskForRating();
     engine.refresh();
     refreshAlarm();
     if (onNight) wake();
@@ -621,3 +638,4 @@ audioMode("playback");
 setupChrome("#07080E", true);
 refreshAlarm();
 engine.refresh();
+window.setTimeout(maybeAskForRating, 4000);
