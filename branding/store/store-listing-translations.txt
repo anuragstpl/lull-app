@@ -1,0 +1,218 @@
+Store listing translations for Lull: Brown Noise Sleep Sounds.
+Each section below is one language. Use the text exactly as written: App name, Short description, Full description.
+
+===== LANGUAGE: es-419 (Spanish (Latin America)) =====
+App name: Lull: Sonidos para Dormir
+Short description: Sonidos para dormir: lluvia, ventilador, ruido marrón y mar, con temporizador
+Full description:
+Lull es una app de sonidos para dormir y relajarse: mezcla lluvia, ventilador, ruido marrón, ruido rosa, olas del mar, tormenta, chimenea, bosque y un tren nocturno, pon el temporizador y deja el teléfono. Todo está incluido: sin suscripción, sin prueba y sin sonidos "premium" bloqueados. Un pequeño banner lo mantiene así, y se oculta en la pantalla de sueño.
+
+NUEVE SONIDOS GENERADOS EN VIVO
+• Lluvia, Ventilador, Ruido marrón, Ruido rosa, Mar, Tormenta, Chimenea, Tren nocturno y Bosque
+• Cada sonido se genera en tu teléfono mientras suena: sin cortes de bucle y nada que descargar
+• El ruido marrón y el rosa son alternativas más suaves al ruido blanco
+
+TU PROPIA MEZCLA
+• Toca un sonido para añadirlo y ajusta su volumen
+• Guarda tus mezclas o empieza con Rainy night, Cabin in the woods o Deep focus
+
+TEMPORIZADOR PARA DORMIR
+• Para a la hora de tu alarma, tras 30 o 60 minutos, o suena toda la noche
+• Se apaga poco a poco durante 90 segundos para que el silencio no te despierte
+• Sigue sonando con la pantalla apagada
+
+PRIVADO
+• Sin cuenta, sin registro y sin micrófono
+• Tus mezclas y ajustes se quedan en tu dispositivo
+
+===== LANGUAGE: es-ES (Spanish (Spain)) =====
+App name: Lull: Sonidos para Dormir
+Short description: Sonidos para dormir: lluvia, ventilador, ruido marrón y mar, con temporizador
+Full description:
+Lull es una app de sonidos para dormir y relajarse: mezcla lluvia, ventilador, ruido marrón, ruido rosa, olas del mar, tormenta, chimenea, bosque y un tren nocturno, pon el temporizador y deja el teléfono. Todo está incluido: sin suscripción, sin prueba y sin sonidos "premium" bloqueados. Un pequeño banner lo mantiene así, y se oculta en la pantalla de sueño.
+
+NUEVE SONIDOS GENERADOS EN VIVO
+• Lluvia, Ventilador, Ruido marrón, Ruido rosa, Mar, Tormenta, Chimenea, Tren nocturno y Bosque
+• Cada sonido se genera en tu teléfono mientras suena: sin cortes de bucle y nada que descargar
+• El ruido marrón y el rosa son alternativas más suaves al ruido blanco
+
+TU PROPIA MEZCLA
+• Toca un sonido para añadirlo y ajusta su volumen
+• Guarda tus mezclas o empieza con Rainy night, Cabin in the woods o Deep focus
+
+TEMPORIZADOR PARA DORMIR
+• Para a la hora de tu alarma, tras 30 o 60 minutos, o suena toda la noche
+• Se apaga poco a poco durante 90 segundos para que el silencio no te despierte
+• Sigue sonando con la pantalla apagada
+
+PRIVADO
+• Sin cuenta, sin registro y sin micrófono
+• Tus mezclas y ajustes se quedan en tu dispositivo
+
+===== LANGUAGE: pt-BR (Portuguese (Brazil)) =====
+App name: Lull: Sons para Dormir
+Short description: Sons para dormir: chuva, ventilador, ruído marrom e mar, com timer de sono
+Full description:
+Lull é um app de sons para dormir e relaxar: misture chuva, ventilador, ruído marrom, ruído rosa, ondas do mar, trovoada, lareira, floresta e um trem noturno, ajuste o timer e largue o celular. Tudo está incluído: sem assinatura, sem teste e sem sons "premium" bloqueados. Um pequeno banner mantém assim, e ele some na tela de sono.
+
+NOVE SONS GERADOS AO VIVO
+• Chuva, Ventilador, Ruído marrom, Ruído rosa, Mar, Trovoada, Lareira, Trem noturno e Floresta
+• Cada som é gerado no seu celular enquanto toca: sem emenda de loop e nada para baixar
+• Ruído marrom e ruído rosa são alternativas mais suaves ao ruído branco
+
+SUA PRÓPRIA MISTURA
+• Toque em um som para adicionar e ajuste o volume de cada um
+• Salve suas misturas ou comece com Rainy night, Cabin in the woods ou Deep focus
+
+TIMER DE SONO
+• Para na hora do seu alarme, depois de 30 ou 60 minutos, ou toca a noite toda
+• Diminui devagar por 90 segundos para o silêncio não te acordar
+• Continua tocando com a tela desligada
+
+PRIVADO
+• Sem conta, sem cadastro e sem microfone
+• Suas misturas e configurações ficam no seu aparelho
+
+===== LANGUAGE: id (Indonesian) =====
+App name: Lull: Suara Tidur & Hujan
+Short description: Suara tidur: hujan, kipas angin, brown noise, ombak laut, dengan timer tidur
+Full description:
+Lull adalah aplikasi suara tidur dan relaksasi: campur suara hujan, kipas angin, brown noise, pink noise, ombak laut, petir, perapian, hutan, dan kereta malam, atur timer tidur, lalu letakkan ponsel. Semua fitur sudah termasuk: tanpa langganan, tanpa masa uji coba, dan tanpa suara "premium" yang dikunci. Satu banner kecil menjaganya tetap begitu, dan banner disembunyikan di layar tidur.
+
+SEMBILAN SUARA YANG DIBUAT LANGSUNG
+• Hujan, Kipas angin, Brown noise, Pink noise, Laut, Petir, Perapian, Kereta malam, dan Hutan
+• Setiap suara dibuat di ponselmu saat diputar: tidak ada jeda loop dan tidak perlu mengunduh apa pun
+• Brown noise dan pink noise adalah alternatif white noise yang lebih lembut
+
+CAMPURAN SENDIRI
+• Ketuk suara untuk menambahkannya dan atur volumenya
+• Simpan campuran favorit atau mulai dari Rainy night, Cabin in the woods, atau Deep focus
+
+TIMER TIDUR
+• Berhenti saat alarm berbunyi, setelah 30 atau 60 menit, atau sepanjang malam
+• Memudar perlahan selama 90 detik agar sunyinya tidak membangunkanmu
+• Tetap berputar saat layar mati
+
+PRIVASI
+• Tanpa akun, tanpa pendaftaran, tanpa mikrofon
+• Campuran dan pengaturanmu tetap di perangkatmu
+
+===== LANGUAGE: de-DE (German) =====
+App name: Lull: Einschlafgeräusche
+Short description: Einschlafgeräusche: Regen, Ventilator, Brown Noise, Meer, mit Sleep-Timer
+Full description:
+Lull spielt beruhigende Geräusche zum Einschlafen, Entspannen und Konzentrieren: Mische Regen, Ventilator, Brown Noise, Pink Noise, Meeresrauschen, Gewitter, Kaminfeuer, Wald und einen Nachtzug, stelle den Timer und leg das Handy weg. Alles ist enthalten: kein Abo, keine Testphase und keine gesperrten "Premium"-Klänge. Ein kleines Banner sorgt dafür, dass es so bleibt, und auf dem Schlafbildschirm ist es ausgeblendet.
+
+NEUN KLÄNGE, LIVE ERZEUGT
+• Regen, Ventilator, Brown Noise, Pink Noise, Meer, Gewitter, Kamin, Nachtzug und Wald
+• Jeder Klang entsteht beim Abspielen auf deinem Handy: keine Schleifen-Nahtstelle, nichts herunterzuladen
+• Brown Noise und Pink Noise sind tiefere, sanftere Alternativen zu White Noise
+
+DEINE EIGENE MISCHUNG
+• Tippe auf einen Klang, um ihn hinzuzufügen, und stelle seine Lautstärke ein
+• Speichere Mischungen oder starte mit Rainy night, Cabin in the woods oder Deep focus
+
+SLEEP-TIMER
+• Stoppt zu deinem Wecker, nach 30 oder 60 Minuten oder spielt die ganze Nacht
+• Blendet langsam über 90 Sekunden aus, damit die Stille dich nicht weckt
+• Spielt auch bei ausgeschaltetem Bildschirm weiter
+
+PRIVAT
+• Kein Konto, keine Anmeldung, kein Mikrofon
+• Deine Mischungen und Einstellungen bleiben auf deinem Gerät
+
+===== LANGUAGE: fr-FR (French (France)) =====
+App name: Lull: Sons pour Dormir
+Short description: Sons pour dormir : pluie, ventilateur, bruit brun, océan, avec minuterie
+Full description:
+Lull diffuse des sons pour dormir, se détendre ou se concentrer : mélangez pluie, ventilateur, bruit brun, bruit rose, vagues de l'océan, orage, feu de cheminée, forêt et train de nuit, réglez la minuterie et posez le téléphone. Tout est inclus : pas d'abonnement, pas d'essai et aucun son "premium" verrouillé. Une petite bannière permet qu'il en reste ainsi, et elle est masquée sur l'écran de nuit.
+
+NEUF SONS GÉNÉRÉS EN DIRECT
+• Pluie, Ventilateur, Bruit brun, Bruit rose, Océan, Orage, Cheminée, Train de nuit et Forêt
+• Chaque son est créé sur votre téléphone pendant la lecture : aucune boucle audible, rien à télécharger
+• Le bruit brun et le bruit rose sont des alternatives plus douces au bruit blanc
+
+VOTRE PROPRE MÉLANGE
+• Touchez un son pour l'ajouter et réglez son volume
+• Enregistrez vos mélanges ou partez de Rainy night, Cabin in the woods ou Deep focus
+
+MINUTERIE DE SOMMEIL
+• S'arrête à l'heure de votre réveil, après 30 ou 60 minutes, ou joue toute la nuit
+• Baisse doucement pendant 90 secondes pour que le silence ne vous réveille pas
+• Continue de jouer écran éteint
+
+CONFIDENTIEL
+• Pas de compte, pas d'inscription, pas de micro
+• Vos mélanges et réglages restent sur votre appareil
+
+===== LANGUAGE: it-IT (Italian) =====
+App name: Lull: Suoni per Dormire
+Short description: Suoni per dormire: pioggia, ventilatore, rumore marrone e mare, con timer
+Full description:
+Lull riproduce suoni per dormire, rilassarsi o concentrarsi: mescola pioggia, ventilatore, rumore marrone, rumore rosa, onde del mare, temporale, camino, bosco e un treno notturno, imposta il timer e appoggia il telefono. Tutto è incluso: nessun abbonamento, nessuna prova e nessun suono "premium" bloccato. Un piccolo banner fa sì che resti così, ed è nascosto nella schermata notte.
+
+NOVE SUONI GENERATI DAL VIVO
+• Pioggia, Ventilatore, Rumore marrone, Rumore rosa, Mare, Temporale, Camino, Treno notturno e Bosco
+• Ogni suono è creato sul telefono mentre suona: nessuno stacco del loop e niente da scaricare
+• Il rumore marrone e il rumore rosa sono alternative più morbide al rumore bianco
+
+IL TUO MIX
+• Tocca un suono per aggiungerlo e regola il suo volume
+• Salva i tuoi mix o parti da Rainy night, Cabin in the woods o Deep focus
+
+TIMER PER DORMIRE
+• Si ferma all'ora della sveglia, dopo 30 o 60 minuti, oppure suona tutta la notte
+• Sfuma lentamente per 90 secondi, così il silenzio non ti sveglia
+• Continua a suonare a schermo spento
+
+PRIVACY
+• Nessun account, nessuna registrazione, nessun microfono
+• I tuoi mix e le impostazioni restano sul dispositivo
+
+===== LANGUAGE: ja-JP (Japanese) =====
+App name: Lull: 雨音とブラウンノイズで快眠
+Short description: 雨音、扇風機、ブラウンノイズ、波の音をミックス。スリープタイマー付きの睡眠サウンド
+Full description:
+Lull は、眠りにつくとき、昼寝、リラックス、集中したいときのための睡眠サウンドアプリです。雨音、扇風機、ブラウンノイズ、ピンクノイズ、波の音、雷、暖炉、森、夜行列車をミックスして、タイマーをセットしたらスマホを置くだけ。すべての機能が使えます。サブスクリプションも体験期間も、ロックされた「プレミアム」サウンドもありません。小さなバナー広告ひとつでこの形を保っており、スリープ画面では表示されません。
+
+その場で生成する9つのサウンド
+• 雨、扇風機、ブラウンノイズ、ピンクノイズ、海、雷、暖炉、夜行列車、森
+• 音は再生しながらスマートフォン内で生成。ループのつなぎ目がなく、ダウンロードも不要
+• ブラウンノイズとピンクノイズは、ホワイトノイズより低く柔らかな音
+
+自分だけのミックス
+• タップで音を追加し、音量を個別に調整
+• お気に入りを保存、または「Rainy night」「Cabin in the woods」「Deep focus」などのプリセットから
+
+スリープタイマー
+• アラームの時刻、30分後、60分後に停止、または一晩中再生
+• 最後は90秒かけてゆっくりフェードアウト
+• 画面を消しても再生を続けます
+
+プライバシー
+• アカウント登録不要、マイク不使用
+• ミックスと設定は端末内にだけ保存されます
+
+===== LANGUAGE: hi-IN (Hindi) =====
+App name: Lull: Brown Noise Sleep Sounds
+Short description: नींद के लिए sleep sounds: बारिश, पंखा, brown noise और समुद्र, sleep timer के साथ
+Full description:
+Lull नींद, आराम और ध्यान के लिए sleep sounds ऐप है: बारिश, पंखा, brown noise, pink noise, समुद्र की लहरें, बादलों की गरज, अलाव, जंगल और रात की ट्रेन मिलाएँ, sleep timer लगाएँ और फ़ोन रख दें। हर फ़ीचर शामिल है: कोई subscription नहीं, कोई trial नहीं और कोई लॉक "premium" आवाज़ नहीं। एक छोटा banner इसे ऐसा ही रखता है, और sleep screen पर वह छिपा रहता है।
+
+नौ आवाज़ें, लाइव बनती हैं
+• बारिश, पंखा, Brown noise, Pink noise, समुद्र, गरज, अलाव, रात की ट्रेन और जंगल
+• हर आवाज़ चलते-चलते आपके फ़ोन पर बनती है: कोई loop का जोड़ नहीं, कुछ डाउनलोड नहीं करना
+• Brown noise और pink noise, white noise से गहरी और नरम आवाज़ें हैं
+
+अपना मिक्स बनाएँ
+• किसी आवाज़ को टैप करके जोड़ें और उसकी volume सेट करें
+• अपने मिक्स सेव करें या Rainy night, Cabin in the woods, Deep focus जैसे preset से शुरू करें
+
+SLEEP TIMER
+• Alarm के समय, 30 या 60 मिनट बाद रुकता है, या पूरी रात चलता है
+• आख़िर में 90 सेकंड में धीरे-धीरे बंद होता है ताकि सन्नाटा आपको न जगाए
+• स्क्रीन बंद होने पर भी चलता रहता है
+
+निजी
+• कोई account, sign-up या microphone नहीं
+• आपके मिक्स और settings आपके डिवाइस पर ही रहते हैं
