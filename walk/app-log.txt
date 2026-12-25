@@ -1,0 +1,600 @@
+2026-12-25 06:03:59.475 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.475 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.475 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.475 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.475 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.476 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec0f0 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.476 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec1b0 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.476 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec210 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.476 Df Lull[20847:104bc] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 06:03:59.477 Df Lull[20847:104bc] [com.apple.CFNetwork:Default] Connection 5: enabling TLS
+2026-12-25 06:03:59.477 Df Lull[20847:104bc] [com.apple.CFNetwork:Default] Connection 5: starting, TC(0x0)
+2026-12-25 06:03:59.477 Df Lull[20847:104bc] [com.apple.network:connection] [C5 70D9C499-5EC5-43B0-90ED-3AFF7EC16CEF Hostname#fdfb6ba1:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{FE30BE15-E885-445A-8311-7E3EFC953C8E}{(null)}{Y}{2}{0x0} (private), proc: C989B270-5E94-3F52-B95A-CAAA2F67DA9D, delegated upid: 0] start
+2026-12-25 06:03:59.477 Df Lull[20847:104bc] [com.apple.network:connection] [C5 Hostname#fdfb6ba1:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 06:03:59.477 Df Lull[20847:104bc] [com.apple.network:connection] [C5 Hostname#fdfb6ba1:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 01A58D8F-CE47-4B8F-95F5-D3278B77EC49
+2026-12-25 06:03:59.477 Df Lull[20847:104bc] [com.apple.network:connection] [C5 Hostname#fdfb6ba1:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 06:03:59.477 Df Lull[20847:104bc] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5] reporting state preparing
+2026-12-25 06:03:59.478 Df Lull[20847:104bc] [com.apple.network:connection] [C5 Hostname#fdfb6ba1:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.000s
+2026-12-25 06:03:59.478 Df Lull[20847:104bc] [com.apple.network:connection] [C5.1 Hostname#fdfb6ba1:443 initial path ((null))] event: path:start @0.000s
+2026-12-25 06:03:59.478 Df Lull[20847:104bc] [com.apple.network:connection] [C5.1 Hostname#fdfb6ba1:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.001s, uuid: 01A58D8F-CE47-4B8F-95F5-D3278B77EC49
+2026-12-25 06:03:59.478 Df Lull[20847:104bc] [com.apple.network:connection] [C5.1 Hostname#fdfb6ba1:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.001s
+2026-12-25 06:03:59.478 Df Lull[20847:104bc] [com.apple.network:connection] [C5.1.1 Hostname#fdfb6ba1:443 initial path ((null))] event: path:start @0.001s
+2026-12-25 06:03:59.478 Df Lull[20847:104bc] [com.apple.network:connection] [C5.1.1 Hostname#fdfb6ba1:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.001s, uuid: 81CE7D7F-5C58-4F62-83C3-D22DA36B5B9E
+2026-12-25 06:03:59.478 Df Lull[20847:104bc] [com.apple.network:connection] [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.001s
+2026-12-25 06:03:59.479 Df Lull[20847:104bc] [com.apple.CFNetwork:Default] Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> setting up Connection 5
+2026-12-25 06:03:59.480 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#c207d959:443
+2026-12-25 06:03:59.480 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#410ea189:443
+2026-12-25 06:03:59.480 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#1ba2f04a:443
+2026-12-25 06:03:59.481 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#b5f1a91f:443
+2026-12-25 06:03:59.481 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#96136a69:443
+2026-12-25 06:03:59.481 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#043fe38b:443
+2026-12-25 06:03:59.481 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#2beb9af5:443
+2026-12-25 06:03:59.482 Df Lull[20847:104eb] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#932acf25:443
+2026-12-25 06:03:59.482 Df Lull[20847:104eb] [com.apple.network:connection] [C5.1.1 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.004s
+2026-12-25 06:03:59.482 Df Lull[20847:104eb] [com.apple.network:connection] [C5.1.1.1 IPv4#c207d959:443 initial path ((null))] event: path:start @0.004s
+2026-12-25 06:03:59.482 Df Lull[20847:104eb] [com.apple.network:connection] [C5.1.1.1 IPv4#c207d959:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.005s, uuid: 8726EEED-3101-45ED-A109-46870B0A52F1
+2026-12-25 06:03:59.484 Df Lull[20847:104eb] [com.apple.network:quic] quic_conn_initialize_inner [C5.1.1.1:2] [-09cdce0bf7d8e52a] created QUIC connection (spin bit enabled)
+2026-12-25 06:03:59.484 Df Lull[20847:104eb] [com.apple.network:connection] [C5.1.1.1 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.006s
+2026-12-25 06:03:59.485 Df Lull[20847:104eb] [com.apple.network:quic] quic_crypto_new_flow [C5.1.1.1:2] [-09cdce0bf7d8e52a] TLS stream is: [C6]
+2026-12-25 06:03:59.485 Df Lull[20847:104eb] [com.apple.network:connection] [C6 F76A5090-D48D-42D2-A53C-E18B4B2EC555 IPv4#c207d959:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{FE30BE15-E885-445A-8311-7E3EFC953C8E}{(null)}{Y}{2}{0x0} (private), proc: C989B270-5E94-3F52-B95A-CAAA2F67DA9D, delegated upid: 0] start
+2026-12-25 06:03:59.486 Df Lull[20847:104eb] [com.apple.network:connection] [C6 IPv4#c207d959:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 06:03:59.486 Df Lull[20847:104eb] [com.apple.network:connection] [C6 IPv4#c207d959:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 8726EEED-3101-45ED-A109-46870B0A52F1
+2026-12-25 06:03:59.486 Df Lull[20847:104eb] [com.apple.network:connection] [C6 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.000s
+2026-12-25 06:03:59.486 Df Lull[20847:104eb] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state preparing
+2026-12-25 06:03:59.486 Df Lull[20847:104eb] [com.apple.network:connection] nw_flow_connected [C6 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:03:59.486 Df Lull[20847:104eb] [com.apple.network:connection] [C6 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.000s
+2026-12-25 06:03:59.486 Df Lull[20847:104eb] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C6:1][0x1357c87e0] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 06:03:59.487 E  Lull[20847:10573] [com.apple.locationd.Core:Core] {"msg":"file does not exist... clearing", "file":/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, "error":Error Domain=NSCocoaErrorDomain Code=260 "The file “com.apple.CoreMotion.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSURL=file:///Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS%2026.5.simruntime/Contents/Resources/RuntimeRoot/private/var/Managed%20Preferences/kCFPreferencesCurrentUser/com.apple.CoreMotion.plist, NSUnderlyingError=0x1357e6d00 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}}
+2026-12-25 06:03:59.487 Df Lull[20847:104eb] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C6:1][0x1357c87e0] Client handshake started
+2026-12-25 06:03:59.487 Df Lull[20847:104eb] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS client enter_early_data
+2026-12-25 06:03:59.487 Df Lull[20847:104eb] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS client read_server_hello
+2026-12-25 06:03:59.487 Df Lull[20847:104eb] [com.apple.network:connection] nw_socket_handle_socket_event [C5.1.1.1:2] Socket received CONNECTED event
+2026-12-25 06:03:59.488 A  Lull[20847:10573] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 06:03:59.490 Df Lull[20847:10443] [com.apple.WebKit:ProcessSwapping] 0x1130bc230 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled because process swap on navigation is disabled
+2026-12-25 06:03:59.494 Df Lull[20847:104c0] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 06:03:59.494 Df Lull[20847:104c0] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 06:03:59.494 Df Lull[20847:10443] [com.apple.WebKit:Process] 0x135745e08 - PageConfiguration::delaysWebProcessLaunchUntilFirstLoad() -> false because of associated processPool value
+2026-12-25 06:03:59.494 Df Lull[20847:10443] [com.apple.WebKit:Process] 0x135638f08 - WebProcessPool::createWebPage: Not delaying WebProcess launch
+2026-12-25 06:03:59.494 Df Lull[20847:10443] [com.apple.WebKit:Process] 0x1130d9200 - [PID=0] WebProcessProxy::constructor:
+2026-12-25 06:03:59.494 Df Lull[20847:10443] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Bundle/Application/9DBB4E9A-F4EF-49A7-B90F-B3FE6B8CE25B/Lull.app'
+2026-12-25 06:03:59.495 Df Lull[20847:10443] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 06:03:59.495 Df Lull[20847:10443] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/5BE88E82-DDE6-4997-8300-42700B0FD914/data/Containers/Data/Application/717A46E6-F672-4807-98BD-F1D274958D15/Library/WebKit/com.anuragstpl.lull/WebsiteData/MediaKeys/v1'
+2026-12-25 06:03:59.495 Df Lull[20847:104c0] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 06:03:59.495 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec3c0 - [PID=0, throttler=0x1130d9290] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-25 06:03:59.495 Df Lull[20847:104c0] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 06:03:59.495 Df Lull[20847:10443] [com.apple.WebKit:Loading] 0x1083b3118 - [pageProxyID=840, webPageID=841, PID=0] WebPageProxy::constructor, site isolation enabled 0
+2026-12-25 06:03:59.495 Df Lull[20847:10443] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::PlaybackSessionManagerProxy(4192761353)
+2026-12-25 06:03:59.495 Df Lull[20847:10443] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::VideoPresentationManagerProxy(4192761353)
+2026-12-25 06:03:59.495 Df Lull[20847:10443] [com.apple.WebKit:Process] 0x1130d9200 - [PID=0] WebProcessProxy::addExistingWebPage: webPage=0x1083b3118, pageProxyID=840, webPageID=841
+2026-12-25 06:03:59.496 Df Lull[20847:10443] [com.apple.WebKit:ProcessSwapping] 0x1130bc230 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled by client
+2026-12-25 06:03:59.496 Df Lull[20847:10443] [com.apple.WebKit:Process] Created visibility propagation interaction <_UIVisibilityPropagationInteraction: 0x1081f8a20> for process with PID=20916
+2026-12-25 06:03:59.497 Df Lull[20847:104eb] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 75C60E02-A641-4C0A-A0A2-B25C90371BBB])
+2026-12-25 06:03:59.508 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 06:03:59.509 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 06:03:59.509 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C6:1][0x1357c87e0] Performing external trust evaluation
+2026-12-25 06:03:59.509 A  Lull[20847:104bc] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.509 A  Lull[20847:104bc] (Security) SecKeyCopyAttributes
+2026-12-25 06:03:59.509 A  Lull[20847:104bc] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.509 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C6:1][0x1357c87e0] Asyncing for external verify block
+2026-12-25 06:03:59.512 Df Lull[20847:104bc] [com.apple.CFNetwork:Default] Connection 5: asked to evaluate TLS Trust
+2026-12-25 06:03:59.513 Df Lull[20847:104bc] [com.apple.CFNetwork:Default] Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> auth completion disp=1 cred=0x0
+2026-12-25 06:03:59.513 Df Lull[20847:104bc] [com.apple.securityd:trust] (Trust 0x13a4c4480) No pending evals, starting
+2026-12-25 06:03:59.514 A  Lull[20847:104bc] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:03:59.535 Df Lull[20847:104bc] [com.apple.xpc:connection] [0x13577f480] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:03:59.536 Df Lull[20847:104bc] [com.apple.securityd:trust] (Trust 0x13a4c4480) Completed async eval kickoff
+2026-12-25 06:03:59.537 Df Lull[20847:10443] [com.apple.WebKit:ViewState] 0x108331000 - WKApplicationStateTrackingView: View with page [0x1083b2a18, pageProxyID=45] was removed from a window, _lastObservedStateWasBackground=0
+2026-12-25 06:03:59.537 Df Lull[20847:10443] [com.apple.WebKit:ViewState] 0x135465000 (pageProxyID=45) -[WKWebView _endLiveResize]
+2026-12-25 06:03:59.546 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=59] WebResourceLoader::didFinishResourceLoad: (length=444)
+2026-12-25 06:03:59.546 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=59 SubResourceLoader::didFinishLoading
+2026-12-25 06:03:59.552 Df Lull[20847:10443] [com.apple.WebKit:ViewState] 0x1130d0220 - ApplicationStateTracker: add observers for scene
+2026-12-25 06:03:59.552 Df Lull[20847:10443] [com.apple.WebKit:ViewState] 0x108331000 - WKApplicationStateTrackingView: View with page [0x1083b2a18, pageProxyID=45] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-25 06:03:59.553 Df Lull[20847:10443] [com.apple.WebKit:ViewState] 0x135465000 (pageProxyID=45) -[WKWebView _endLiveResize]
+2026-12-25 06:03:59.554 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: com.google.backgroundPing, expirationHandler: <__NSMallocBlock__: 0x13a46c810>
+2026-12-25 06:03:59.555 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x1356f2300>
+2026-12-25 06:03:59.555 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x1356f2300>
+2026-12-25 06:03:59.555 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x135700a00>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1000 (elapsed = 0).
+2026-12-25 06:03:59.556 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec480 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.557 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=35] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:03:59.557 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=35] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:03:59.557 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=35] WebResourceLoader::didFinishResourceLoad: (length=251)
+2026-12-25 06:03:59.557 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=35 SubResourceLoader::didFinishLoading
+2026-12-25 06:03:59.558 Df Lull[20847:104bc] [com.apple.CFNetwork:Default] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> resuming, timeouts(60.0, 604800.0) qos(0x19) voucher((null)) activity(00000000-0000-0000-0000-000000000000)
+2026-12-25 06:03:59.579 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=84] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:03:59.580 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=84 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:03:59.580 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=84] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:03:59.580 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=84] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:03:59.580 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=84] WebResourceLoader::WebResourceLoader
+2026-12-25 06:03:59.581 Df Lull[20847:104c4] [com.apple.securityd:trust] (Trust 0x13a4c4480) trustd returned 4
+2026-12-25 06:03:59.582 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 06:03:59.582 Df Lull[20847:104c4] [com.apple.securityd:trust] (Trust 0x13a4c4600) No pending evals, starting
+2026-12-25 06:03:59.582 A  Lull[20847:104c4] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:03:59.582 Df Lull[20847:104c4] [com.apple.xpc:connection] [0x1356f5180] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:03:59.582 Df Lull[20847:104c4] [com.apple.securityd:trust] (Trust 0x13a4c4600) Completed async eval kickoff
+2026-12-25 06:03:59.582 Df Lull[20847:104c4] [com.apple.xpc:connection] [0x13577f480] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:03:59.589 Df Lull[20847:104bc] [com.apple.network:path] nw_path_libinfo_path_check [530EB5DB-73FE-40C0-AC6F-049916FC1B7A Hostname#542a7492:0 tcp, legacy-socket, attribution: developer]
+	libinfo check path: satisfied (Path is satisfied), interface: en0
+2026-12-25 06:03:59.589 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.2 Hostname#fdfb6ba1:443 initial path ((null))] event: path:start @0.112s
+2026-12-25 06:03:59.590 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.2 Hostname#fdfb6ba1:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.112s, uuid: D6170D65-82E7-47C6-8CEF-E6CD892E574A
+2026-12-25 06:03:59.590 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.592 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.594 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec540 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.594 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec5a0 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.597 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec600 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.597 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.119s
+2026-12-25 06:03:59.597 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec660 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.598 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec6c0 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.598 Df Lull[20847:10443] [com.apple.WebKit:ViewState] 0x1083b2a18 - [pageProxyID=45, webPageID=46, PID=20929] WebPageProxy::viewIsBecomingVisible:
+2026-12-25 06:03:59.598 Df Lull[20847:10443] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-25 06:03:59.600 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec720 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.600 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec780 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.601 Df Lull[20847:104bf] (AppTrackingTransparency) [ATTrackingManager] trackingAuthorizationStatus API call invoked.
+2026-12-25 06:03:59.601 Df Lull[20847:104bf] (AppTrackingTransparency) [ATTrackingManager] Performing TCC Access Preflight Request.
+2026-12-25 06:03:59.601 Df Lull[20847:104bf] (AppTrackingTransparency) [ATTrackingManager] Returning from trackingAuthorizationStatus - 0
+2026-12-25 06:03:59.602 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec0c0 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.609 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec480 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.610 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.610 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20927] 0x106a9c008 - [webPageID=31] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.619 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.619 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.619 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.619 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.619 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.620 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.624 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20927] 0x106a9c008 - [webPageID=31] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.655 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec0c0 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.658 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec540 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.659 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec5a0 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.659 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec600 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.660 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec660 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.660 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec6c0 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.660 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec720 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.660 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec780 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.697 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1.2 IPv4#410ea189:443 initial path ((null))] event: path:start @0.220s
+2026-12-25 06:03:59.713 Df Lull[20847:104eb] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.WebContent([app<com.anuragstpl.lull((null))>:20847])>{vt hash: 71395982}[uuid:75C60E02-A641-4C0A-A0A2-B25C90371BBB]{definition:com.apple.WebKit.WebContent[extension][client]}:20933]
+2026-12-25 06:03:59.729 Df Lull[20847:104eb] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 75C60E02-A641-4C0A-A0A2-B25C90371BBB]) pid: 20933.
+2026-12-25 06:03:59.729 Df Lull[20847:104bc] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 06:03:59.730 Df Lull[20847:10443] [com.apple.xpc:connection] [0x1356f7ac0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:03:59.731 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1.2 IPv4#410ea189:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.253s, uuid: F78D5D14-7A5E-470C-9A85-5DF01AB4E08D
+2026-12-25 06:03:59.734 Df Lull[20847:104c4] [com.apple.network:quic] quic_conn_initialize_inner [C5.1.1.2:2] [-aa055932b30d9661] created QUIC connection (spin bit enabled)
+2026-12-25 06:03:59.734 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1.2 IPv4#410ea189:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.256s
+2026-12-25 06:03:59.740 Df Lull[20847:104c4] [com.apple.network:quic] quic_crypto_new_flow [C5.1.1.2:2] [-aa055932b30d9661] TLS stream is: [C7]
+2026-12-25 06:03:59.742 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=53] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 06:03:59.743 Df Lull[20847:104c4] [com.apple.network:connection] [C7 52BB2647-8C37-4DDB-A464-DEF6EB5425FF IPv4#410ea189:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{FE30BE15-E885-445A-8311-7E3EFC953C8E}{(null)}{Y}{2}{0x0} (private), proc: C989B270-5E94-3F52-B95A-CAAA2F67DA9D, delegated upid: 0] start
+2026-12-25 06:03:59.743 Df Lull[20847:104c4] [com.apple.network:connection] [C7 IPv4#410ea189:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 06:03:59.743 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=52] WebResourceLoader::didReceiveResponse: (httpStatusCode=204)
+2026-12-25 06:03:59.743 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=53] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 06:03:59.744 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20929]: [pageID=46, frameID=4294967299, resourceID=53 SubResourceLoader::didFinishLoading
+2026-12-25 06:03:59.744 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=52] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 06:03:59.744 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20929]: [pageID=46, frameID=4294967299, resourceID=52 SubResourceLoader::didFinishLoading
+2026-12-25 06:03:59.744 Df Lull[20847:104c4] [com.apple.network:connection] [C7 IPv4#410ea189:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.001s, uuid: F78D5D14-7A5E-470C-9A85-5DF01AB4E08D
+2026-12-25 06:03:59.745 Df Lull[20847:104c4] [com.apple.network:connection] [C7 IPv4#410ea189:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.002s
+2026-12-25 06:03:59.745 Df Lull[20847:104c4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C7] reporting state preparing
+2026-12-25 06:03:59.745 Df Lull[20847:104c4] [com.apple.network:connection] nw_flow_connected [C7 IPv4#410ea189:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:03:59.745 Df Lull[20847:104c4] [com.apple.network:connection] [C7 IPv4#410ea189:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.002s
+2026-12-25 06:03:59.800 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec180 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.804 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C7:1][0x1357cb260] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 06:03:59.804 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C7:1][0x1357cb260] Client handshake started
+2026-12-25 06:03:59.804 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS client enter_early_data
+2026-12-25 06:03:59.806 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:03:59.813 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20929] 0x108df8008 - [webPageID=46] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:03:59.815 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS client read_server_hello
+2026-12-25 06:03:59.816 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec180 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.securityd:trust] (Trust 0x13a4c4600) trustd returned 4
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Connection 5: TLS Trust result 0
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C6:1][0x1357c87e0] Returning from external verify block with result: true
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C6:1][0x1357c87e0] Certificate verification result: OK
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 06:03:59.824 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 06:03:59.825 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 06:03:59.825 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.825 A  Lull[20847:104c4] (Security) SecKeyCopyAttributes
+2026-12-25 06:03:59.825 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.825 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.825 A  Lull[20847:104c4] (Security) SecKeyCopyAttributes
+2026-12-25 06:03:59.825 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.825 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS 1.3 client done
+2026-12-25 06:03:59.825 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS client finish_client_handshake
+2026-12-25 06:03:59.825 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C6:1][0x1357c87e0] Client handshake state: TLS client done
+2026-12-25 06:03:59.825 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C6:1][0x1357c87e0] Client handshake done
+2026-12-25 06:03:59.826 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.826 A  Lull[20847:104c4] (Security) SecKeyCopyAttributes
+2026-12-25 06:03:59.826 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.826 Df Lull[20847:104c4] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C6:1][0x1357c87e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(339ms) flight_time(8ms) rtt(7ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:03:59.826 Df Lull[20847:104c4] [com.apple.network:connection] nw_flow_connected [C6 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:03:59.826 Df Lull[20847:104c4] [com.apple.network:connection] [C6 IPv4#c207d959:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.340s
+2026-12-25 06:03:59.826 Df Lull[20847:104c4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state ready
+2026-12-25 06:03:59.826 Df Lull[20847:104c4] [com.apple.xpc:connection] [0x1356f5180] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:03:59.826 Df Lull[20847:104c4] [com.apple.network:connection] nw_socket_handle_socket_event [C5.1.1.2:2] Socket received CONNECTED event
+2026-12-25 06:03:59.827 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 06:03:59.827 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 06:03:59.827 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 06:03:59.828 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 06:03:59.829 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#c207d959:443
+2026-12-25 06:03:59.846 Df Lull[20847:10443] [com.apple.WebKit:Loading] 0x1083b2a18 - [pageProxyID=45, webPageID=46, PID=20929] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.199 firstMeaningfulPaint=0.244 domContentLoaded=0.199 loadEvent=0.257 subresourcesFinished=0.534
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#410ea189:443
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#1ba2f04a:443
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#b5f1a91f:443
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#96136a69:443
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#043fe38b:443
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#2beb9af5:443
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#932acf25:443
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.2 Hostname#fdfb6ba1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.372s
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 06:03:59.850 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C7:1][0x1357cb260] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 06:03:59.851 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C7:1][0x1357cb260] Performing external trust evaluation
+2026-12-25 06:03:59.851 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.851 A  Lull[20847:104c4] (Security) SecKeyCopyAttributes
+2026-12-25 06:03:59.851 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.851 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C7:1][0x1357cb260] Asyncing for external verify block
+2026-12-25 06:03:59.853 Df Lull[20847:104c4] [com.apple.network:quic] quic_pmtud_restart [C5.1.1.1:2] [-e9cdce0bf7d8e52a] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 06:03:59.853 Df Lull[20847:104c4] [com.apple.network:quic] quic_crypto_tls_ready_inner [C5.1.1.1:2] [-e9cdce0bf7d8e52a] QUIC connection established in 368.604 ms, RTT 8.898 ms
+2026-12-25 06:03:59.857 Df Lull[20847:104c4] [com.apple.network:connection] nw_flow_connected [C5.1.1.1 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:03:59.857 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1.1 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.379s
+2026-12-25 06:03:59.857 Df Lull[20847:104c4] [com.apple.network:connection] nw_flow_connected [C5.1.1.1 IPv4#c207d959:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-1663530262)
+2026-12-25 06:03:59.857 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1.1 IPv4#c207d959:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.380s
+2026-12-25 06:03:59.859 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1 Hostname#fdfb6ba1:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.381s
+2026-12-25 06:03:59.859 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1 Hostname#fdfb6ba1:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.381s
+2026-12-25 06:03:59.860 Df Lull[20847:104c4] [com.apple.network:quic] quic_frame_write_CONNECTION_CLOSE [C5.1.1.2:2] [-ea055932b30d9661] sending CONNECTION_CLOSE, code NO_ERROR, type UNKNOWN, reason <null>
+2026-12-25 06:03:59.860 Df Lull[20847:104c4] [com.apple.network:connection] [C7 52BB2647-8C37-4DDB-A464-DEF6EB5425FF IPv4#410ea189:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, tls, definite, attribution: developer] cancel
+2026-12-25 06:03:59.861 E  Lull[20847:104c4] [com.apple.network:connection] nw_connection_copy_protocol_metadata_internal_block_invoke [C7] Client called nw_connection_copy_protocol_metadata_internal on unconnected nw_connection
+2026-12-25 06:03:59.861 E  Lull[20847:104c4] [com.apple.network:connection] nw_connection_copy_protocol_metadata_internal_block_invoke [C7] Client called nw_connection_copy_protocol_metadata_internal on unconnected nw_connection
+2026-12-25 06:03:59.861 E  Lull[20847:104c4] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C7] Client called nw_connection_copy_connected_local_endpoint on unconnected nw_connection
+2026-12-25 06:03:59.861 E  Lull[20847:104c4] [com.apple.network:connection] nw_connection_copy_connected_remote_endpoint_block_invoke [C7] Client called nw_connection_copy_connected_remote_endpoint on unconnected nw_connection
+2026-12-25 06:03:59.861 Df Lull[20847:104c4] [com.apple.network:connection] [C7 52BB2647-8C37-4DDB-A464-DEF6EB5425FF IPv4#410ea189:443 quic-connection, url: https://googleads.g.doubleclick.net/pagead/interaction/, tls, definite, attribution: developer] cancelled
+	[C7 F78D5D14-7A5E-470C-9A85-5DF01AB4E08D <NULL><-><NULL>]
+	Connected Path: (null)
+	Duration: 0.117s, QUIC @0.002s took 0.000s,  took 4294967.295s
+2026-12-25 06:03:59.861 Df Lull[20847:104c4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C7] reporting state cancelled
+2026-12-25 06:03:59.861 Df Lull[20847:104c4] [com.apple.network:quic] quic_conn_log_summary [C5.1.1.2:2] [-ea055932b30d9661] 
+	Connection attempts: 1, RETRY received: no, PTOs: 0
+	Early data: no, Keep-alives sent/acknowledged: 0/0, ECN state: handshake validation succeeded, L4S: disabled
+	RTT: base 11 ms, network 11 ms, latest 11 ms, minimum 11 ms, smoothed 11 ms (variance 4 ms)
+	Path MTU: 1280, minimum MSS: 1200
+	Migration events: 0, paths validated: 0
+	Inbound unidirectional/bidirectional streams: 0/0
+	Outbound unidirectional/bidirectional streams: 0/0
+	DATA_BLOCKED frames sent/received: 0/0
+	STREAM_DATA_BLOCKED frames sent/received: 0/0
+2026-12-25 06:03:59.862 Df Lull[20847:104c4] [com.apple.network:connection] nw_flow_connected [C5 IPv4#c207d959:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 06:03:59.862 Df Lull[20847:104c4] [com.apple.network:connection] [C5 IPv4#c207d959:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.384s
+2026-12-25 06:03:59.862 Df Lull[20847:104c4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C5] reporting state ready
+2026-12-25 06:03:59.862 E  Lull[20847:104c4] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x13a464a00:socket
+2026-12-25 06:03:59.862 Df Lull[20847:104c4] [com.apple.network:quic] quic_migration_path_event_block_invoke [C5.1.1.1:2] [-e9cdce0bf7d8e52a] path bf8aef230bca6cff over en0 received event established
+2026-12-25 06:03:59.863 Df Lull[20847:104c4] [com.apple.network:quic] quic_migration_evaluate_primary [C5.1.1.1:2] [-e9cdce0bf7d8e52a] promoted path 0x1083a9c00 over en0 to primary
+2026-12-25 06:03:59.863 Df Lull[20847:104c4] [com.apple.network:] nw_protocol_instance_report_ready [C5.1.1.1:2] Calling notify with interface en0 for flow_registration 4A445D9E-9156-4D43-8772-C4DE9EB6079D
+2026-12-25 06:03:59.863 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1.1 IPv4#c207d959:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.386s, uuid: 8726EEED-3101-45ED-A109-46870B0A52F1
+2026-12-25 06:03:59.863 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1.1 Hostname#fdfb6ba1:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.386s, uuid: 81CE7D7F-5C58-4F62-83C3-D22DA36B5B9E
+2026-12-25 06:03:59.863 Df Lull[20847:104c4] [com.apple.network:connection] [C5.1 Hostname#fdfb6ba1:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.386s, uuid: 01A58D8F-CE47-4B8F-95F5-D3278B77EC49
+2026-12-25 06:03:59.863 Df Lull[20847:104c4] [com.apple.network:connection] [C5 IPv4#c207d959:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.386s, uuid: 01A58D8F-CE47-4B8F-95F5-D3278B77EC49
+2026-12-25 06:03:59.863 Df Lull[20847:104c4] [com.apple.network:quic] quic_stream_create_inbound [C5.1.1.1:2] [-e9cdce0bf7d8e52a] creating inbound stream 3
+2026-12-25 06:03:59.864 Df Lull[20847:104c4] [com.apple.network:quic] quic_migration_evaluate [C5.1.1.1:2] [-e9cdce0bf7d8e52a] evaluating path migration
+2026-12-25 06:03:59.864 Df Lull[20847:104c4] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C5.1.1.1:2] [-e9cdce0bf7d8e52a] path bf8aef230bca6cff state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 06:03:59.864 Df Lull[20847:104c4] [com.apple.network:quic] quic_migration_evaluate [C5.1.1.1:2] [-e9cdce0bf7d8e52a] current path is usable, no strong fallback or we are probing
+2026-12-25 06:03:59.864 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Connection 0: creating secure tcp or quic connection
+2026-12-25 06:03:59.865 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Connection 8: enabling TLS
+2026-12-25 06:03:59.865 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Connection 8: starting, TC(0x0)
+2026-12-25 06:03:59.869 Df Lull[20847:104c4] [com.apple.network:connection] [C8 B6147161-06FC-4DF9-B86F-6CA97E9E74B2 Hostname#e63389d1:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{FE30BE15-E885-445A-8311-7E3EFC953C8E}{(null)}{Y}{2}{0x0} (private), proc: C989B270-5E94-3F52-B95A-CAAA2F67DA9D, delegated upid: 0] start
+2026-12-25 06:03:59.869 Df Lull[20847:104c4] [com.apple.network:connection] [C8 Hostname#e63389d1:443 initial parent-flow ((null))] event: path:start @0.000s
+2026-12-25 06:03:59.870 Df Lull[20847:104c4] [com.apple.network:connection] [C8 Hostname#e63389d1:443 waiting parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 9E0D74A7-E2A7-41DD-AFB4-0F0AA9EF7F8A
+2026-12-25 06:03:59.870 Df Lull[20847:104c4] [com.apple.network:connection] [C8 Hostname#e63389d1:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.001s
+2026-12-25 06:03:59.871 Df Lull[20847:104c4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C8] reporting state preparing
+2026-12-25 06:03:59.896 Df Lull[20847:104c4] [com.apple.network:connection] [C8 Hostname#e63389d1:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_child @0.026s
+2026-12-25 06:03:59.896 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1 Hostname#e63389d1:443 initial path ((null))] event: path:start @0.026s
+2026-12-25 06:03:59.896 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1 Hostname#e63389d1:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.027s, uuid: 9E0D74A7-E2A7-41DD-AFB4-0F0AA9EF7F8A
+2026-12-25 06:03:59.896 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1 Hostname#e63389d1:443 in_progress transform (satisfied (Path is satisfied), interface: en0)] event: transform:start @0.027s
+2026-12-25 06:03:59.897 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.1 Hostname#e63389d1:443 initial path ((null))] event: path:start @0.027s
+2026-12-25 06:03:59.897 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.1 Hostname#e63389d1:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.027s, uuid: 053D6321-B1A8-4339-B5C2-3B4E02B0C765
+2026-12-25 06:03:59.904 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.1 Hostname#e63389d1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.035s
+2026-12-25 06:03:59.906 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> setting up Connection 8
+2026-12-25 06:03:59.907 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.907 A  Lull[20847:104c4] (Security) SecKeyCopyAttributes
+2026-12-25 06:03:59.907 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.907 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C6:1][0x1357c87e0] Asyncing for session update block
+2026-12-25 06:03:59.908 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.908 A  Lull[20847:104c4] (Security) SecKeyCopyAttributes
+2026-12-25 06:03:59.908 A  Lull[20847:104c4] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:03:59.908 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C6:1][0x1357c87e0] Asyncing for session update block
+2026-12-25 06:03:59.909 Df Lull[20847:104c4] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C6:1][0x1357c87e0] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(339ms) flight_time(8ms) rtt(7ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:03:59.909 Df Lull[20847:104c4] [com.apple.network:connection] nw_flow_connected [C6 IPv4#c207d959:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:03:59.910 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Connection 5: connected successfully
+2026-12-25 06:03:59.911 E  Lull[20847:104c4] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C5] Connection has no local endpoint
+2026-12-25 06:03:59.911 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Connection 5: TLS handshake complete
+2026-12-25 06:03:59.911 E  Lull[20847:104c4] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C5] Connection has no local endpoint
+2026-12-25 06:03:59.911 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Connection 5: ready C(N) E(N)
+2026-12-25 06:03:59.921 Df Lull[20847:104c4] [com.apple.network:connection] [C5] event: client:connection_reused @0.444s
+2026-12-25 06:03:59.923 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> now using Connection 5
+2026-12-25 06:03:59.924 Df Lull[20847:104c4] [com.apple.cfnetwork:h3stream] 0x13a538c58 ID=0 Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> sent request, body N 0
+2026-12-25 06:03:59.924 Df Lull[20847:104c4] [com.apple.network:quic] quic_path_destroy [C5.1.1.2:2] [-ea055932b30d9661] destroying path 0x1083ab9c0
+2026-12-25 06:03:59.927 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C6:1][0x1357c87e0] Returning from session update block
+2026-12-25 06:03:59.927 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C6:1][0x1357c87e0] Returning from session update block
+2026-12-25 06:03:59.930 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C8.1.1 Hostname#e63389d1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#a9acc005:443
+2026-12-25 06:03:59.930 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.1 Hostname#e63389d1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.061s
+2026-12-25 06:03:59.937 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.1.1 IPv4#a9acc005:443 initial path ((null))] event: path:start @0.067s
+2026-12-25 06:03:59.937 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.1.1 IPv4#a9acc005:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.067s, uuid: 83597755-2794-48CC-A1CE-249FA934DA4D
+2026-12-25 06:03:59.941 Df Lull[20847:104c4] [com.apple.network:quic] quic_conn_initialize_inner [C8.1.1.1:2] [-f429f308067df261] created QUIC connection (spin bit enabled)
+2026-12-25 06:03:59.942 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.1.1 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.072s
+2026-12-25 06:03:59.950 Df Lull[20847:104c4] [com.apple.network:quic] quic_crypto_new_flow [C8.1.1.1:2] [-f429f308067df261] TLS stream is: [C9]
+2026-12-25 06:03:59.951 Df Lull[20847:104c4] [com.apple.network:connection] [C9 1DCEF102-0CF5-4A0A-85E1-7421FA17BFA1 IPv4#a9acc005:443 quic-connection, url: https://pagead2.googleadservices.com/pagead/adview, tls, definite, attribution: developer, context: com.apple.CFNetwork.NSURLSession.{FE30BE15-E885-445A-8311-7E3EFC953C8E}{(null)}{Y}{2}{0x0} (private), proc: C989B270-5E94-3F52-B95A-CAAA2F67DA9D, delegated upid: 0] start
+2026-12-25 06:03:59.951 Df Lull[20847:104c4] [com.apple.network:connection] [C9 IPv4#a9acc005:443 initial socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:start @0.000s
+2026-12-25 06:03:59.951 Df Lull[20847:104c4] [com.apple.network:connection] [C9 IPv4#a9acc005:443 waiting socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.000s, uuid: 83597755-2794-48CC-A1CE-249FA934DA4D
+2026-12-25 06:03:59.961 Df Lull[20847:104c4] [com.apple.network:connection] [C9 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.010s
+2026-12-25 06:03:59.961 Df Lull[20847:104c4] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C9] reporting state preparing
+2026-12-25 06:03:59.962 Df Lull[20847:104c4] [com.apple.network:connection] nw_flow_connected [C9 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:03:59.962 Df Lull[20847:104c4] [com.apple.network:connection] [C9 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.010s
+2026-12-25 06:03:59.977 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_session_apply_protocol_options_for_transport_block_invoke_2(2367) [C9:1][0x1082b3c60] TLS configured [server(0) min_version(0x0304) max_version(0x0304) name(redacted) tickets(false) false_start(false) enforce_ev(false) enforce_ats(false) ats_non_pfs_ciphersuite_allowed(false) cc_mode_enforced(false) ech(false) pqtls(true), pake(false) skip_ats_trust(false)]
+2026-12-25 06:03:59.977 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2806) [C9:1][0x1082b3c60] Client handshake started
+2026-12-25 06:03:59.977 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS client enter_early_data
+2026-12-25 06:03:59.978 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS client read_server_hello
+2026-12-25 06:03:59.984 Df Lull[20847:104c4] [com.apple.network:quic] quic_stream_create_inbound [C5.1.1.1:2] [-e9cdce0bf7d8e52a] creating inbound stream 7 (out of order)
+2026-12-25 06:03:59.987 Df Lull[20847:104c4] [com.apple.network:quic] quic_stream_create_inbound [C5.1.1.1:2] [-e9cdce0bf7d8e52a] creating inbound stream 11
+2026-12-25 06:03:59.989 Df Lull[20847:104c4] [com.apple.network:connection] nw_socket_handle_socket_event [C8.1.1.1:2] Socket received CONNECTED event
+2026-12-25 06:03:59.997 Df Lull[20847:104c4] [com.apple.cfnetwork:h3stream] 0x13a538c58 ID=0 Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> received response, status 200 content K
+2026-12-25 06:03:59.997 A  Lull[20847:104c4] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 06:03:59.998 Df Lull[20847:104c4] [com.apple.xpc:connection] [0x1356f4500] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:04:00.024 Df Lull[20847:104c4] [com.apple.xpc:connection] [0x1356f4500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:00.024 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> response ended
+2026-12-25 06:04:00.024 Df Lull[20847:104c4] [com.apple.network:connection] [C5] event: client:connection_idle @0.547s
+2026-12-25 06:04:00.024 Df Lull[20847:104c4] [com.apple.CFNetwork:Default] Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> done using Connection 5
+2026-12-25 06:04:00.040 Df Lull[20847:104bb] [com.apple.CFNetwork:Summary] Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> summary for task success {transaction_duration_ms=564, response_status=200, connection=5, protocol="h3", domain_lookup_duration_ms=3, connect_duration_ms=378, secure_connection_duration_ms=368, private_relay=false, request_start_ms=447, request_duration_ms=1, response_start_ms=521, response_duration_ms=27, request_bytes=1517, request_throughput_kbps=9328, response_bytes=367, response_throughput_kbps=105, cache_hit=false}
+2026-12-25 06:04:00.040 Df Lull[20847:104bb] [com.apple.CFNetwork:Default] Task <D6A1BE12-B271-413A-9A5D-33B94C94CC90>.<1> finished successfully
+2026-12-25 06:04:00.040 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 06:04:00.040 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x13a49b000>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 999 (elapsed = 1), _expireHandler: <__NSMallocBlock__: 0x13a47a220>
+2026-12-25 06:04:00.041 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x1356f2300> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x13a49b000>: taskID = 2, taskName = com.google.backgroundPing, creationTime = 999 (elapsed = 1))
+2026-12-25 06:04:00.041 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.2 Hostname#e63389d1:443 initial path ((null))] event: path:start @0.171s
+2026-12-25 06:04:00.041 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=84] WebResourceLoader::didReceiveResponse: (httpStatusCode=400)
+2026-12-25 06:04:00.041 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=84] WebResourceLoader::didFinishResourceLoad: (length=0)
+2026-12-25 06:04:00.041 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=84 SubResourceLoader::didFinishLoading
+2026-12-25 06:04:00.044 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.2 Hostname#e63389d1:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.174s, uuid: ABF36D9C-196F-4720-9693-490235A865A9
+2026-12-25 06:04:00.048 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.2 Hostname#e63389d1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:start_dns @0.178s
+2026-12-25 06:04:00.049 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client read_hello_retry_request
+2026-12-25 06:04:00.049 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client read_server_hello
+2026-12-25 06:04:00.050 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20927] 0x106a9c008 - [webPageID=31] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:04:00.052 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client read_encrypted_extensions
+2026-12-25 06:04:00.067 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec120 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:04:00.072 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec0c0 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:04:00.075 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20927] 0x106a9c008 - [webPageID=31] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:04:00.075 Df Lull[20847:10443] (WebKit) WebContent[20933] Installed launch log hook
+2026-12-25 06:04:00.076 Df Lull[20847:10443] [com.apple.WebKit:Process] 0x1130d9200 - [PID=20933] WebProcessProxy::didFinishLaunching:
+2026-12-25 06:04:00.077 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::didConnectToProcess
+2026-12-25 06:04:00.077 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=1, backgroundActivities=2)
+2026-12-25 06:04:00.077 Df Lull[20847:10443] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-25 06:04:00.077 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9200 - [PID=20933] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-25 06:04:00.077 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=101] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:04:00.077 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9200 - [PID=20933] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-25 06:04:00.077 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=101 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:04:00.078 Df Lull[20847:10443] [com.apple.WebKit:Process] 0x11315c190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x1130d9200) state = 1 has connection = 1 XPC endpoint message = 0x1081ec200
+2026-12-25 06:04:00.078 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=101] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:04:00.078 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=101] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:04:00.078 Df Lull[20847:10443] [com.apple.xpc:connection] WebContent[20933] [0x100d9bdf0] invalidated after the last release of the connection object
+2026-12-25 06:04:00.078 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=101] WebResourceLoader::WebResourceLoader
+2026-12-25 06:04:00.079 Df Lull[20847:104bf] [com.apple.WebKit:ProcessSuspension] 0x113178480 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Foreground Assertion' for process with PID=20933
+2026-12-25 06:04:00.079 Df Lull[20847:10443] [com.apple.xpc:connection] WebContent[20933] [0x100d9fbf0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:04:00.082 Df Lull[20847:104bf] [com.apple.WebKit:ProcessSuspension] 0x113178480 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:04:00.083 Df Lull[20847:10443] [com.apple.WebKit:Loading] WebContent[20933] Received Launch Services database
+2026-12-25 06:04:00.086 Df Lull[20847:104c4] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client read_certificate_request
+2026-12-25 06:04:00.087 Df Lull[20847:104c4] [com.apple.network:connection] nw_endpoint_resolver_update [C8.1.2 Hostname#e63389d1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] Adding endpoint handler for IPv4#a9acc005:443
+2026-12-25 06:04:00.087 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.2 Hostname#e63389d1:443 in_progress resolver (satisfied (Path is satisfied), interface: en0)] event: resolver:receive_dns @0.217s
+2026-12-25 06:04:00.087 Df Lull[20847:10443] [com.apple.WebKit:Process] WebContent[20933] getNetworkProcessConnection: Request connection for core identifier 7
+2026-12-25 06:04:00.087 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec3c0 - [PID=20933, throttler=0x1130d9290] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-25 06:04:00.087 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=2)
+2026-12-25 06:04:00.088 Df Lull[20847:10443] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+2026-12-25 06:04:00.088 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9200 - [PID=20933] WebProcessProxy::didChangeThrottleState: type=1
+2026-12-25 06:04:00.088 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9200 - [PID=20933] WebProcessProxy::didChangeThrottleState(Background) Taking background assertion for network process
+2026-12-25 06:04:00.088 Df Lull[20847:104c0] [com.apple.WebKit:ProcessSuspension] 0x113178540 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Background Assertion' for process with PID=20933
+2026-12-25 06:04:00.088 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x11315c190 - NetworkProcessProxy::getNetworkProcessConnection: Taking a background assertion because web process pid 20933 (core identifier 7) is requesting a connection
+2026-12-25 06:04:00.088 Df Lull[20847:104c0] [com.apple.WebKit:ProcessSuspension] 0x113178540 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:04:00.115 Df Lull[20847:10443] [com.apple.WebKit:Process] WebContent[20933] 0x10d060100 - [sessionID=1] WebProcess::initializeLogForwarding: Debug logging enabled: 0
+2026-12-25 06:04:00.116 Df Lull[20847:10443] [com.apple.WebKit:Process] WebContent[20933] WebProcess::platformInitializeWebProcess
+2026-12-25 06:04:00.121 Df Lull[20847:10443] [com.apple.xpc:connection] WebContent[20933] [0x100da16e0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-25 06:04:00.121 Df Lull[20847:10443] [com.apple.xpc:connection] WebContent[20933] [0x100da16e0] Connection returned listener port: 0x3703
+2026-12-25 06:04:00.121 Df Lull[20847:10443] [com.apple.xpc:connection] WebContent[20933] [0x100da1820] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 06:04:00.121 Df Lull[20847:10443] [com.apple.xpc:connection] WebContent[20933] [0x1044f0000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x100da16e0.peer[20933].0x1044f0000
+2026-12-25 06:04:00.128 Df Lull[20847:10443] [com.apple.Accessibility:AXSupportCommon] WebContent[20933] Application accessibility enabled: 0, (
+	0   libAccessibility.dylib              0x0000000192a7d6d4 _AXSApplicationAccessibilitySetEnabled + 80
+	1   WebKit                              0x000000018e85517c _ZN6WebKit10WebProcess28platformInitializeWebProcessERNS_28WebProcessCreationParametersE + 2196
+	2   WebKit                              0x000000018ea4ba0c _ZN6WebKit10WebProcess20initializeWebProcessEONS_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEE + 188
+	3   WebKit                              0x000000018e399bdc _ZN3IPC18handleMessageAsyncIN8Messages10WebProcess20InitializeWebProcessENS_10ConnectionEN6WebKit10WebProcessES6_FvONS5_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEEEEEvRT0_RNS_7DecoderEPT1_MT2_T3_ + 228
+	4   WebKit                              0x000000018ee1a098 _ZN3IPC10Connection15dispatchMessageEN3WTF9UniqueRefINS_7DecoderEEE + 620
+	5   WebKit                              0x000000018ee357e0 _Z<…>
+2026-12-25 06:04:00.128 Df Lull[20847:10443] [com.apple.Accessibility:AXSupportCommon] WebContent[20933] Stored App AX setting: 0
+2026-12-25 06:04:00.130 Df Lull[20847:10443] [com.apple.Accessibility:AXSupportCommon] WebContent[20933] AXS AccessibilityEnabled: (app ax: 0), ax settings: 0, cached: 0
+2026-12-25 06:04:00.130 Df Lull[20847:104c0] [com.apple.xpc:connection] [0x1356f7ac0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:04:00.131 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.2.1 IPv4#a9acc005:443 initial path ((null))] event: path:start @0.261s
+2026-12-25 06:04:00.131 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.2.1 IPv4#a9acc005:443 waiting path (satisfied (Path is satisfied), interface: en0)] event: path:satisfied @0.262s, uuid: 7780767B-F8A4-4D44-93EF-0267BD8B0C1B
+2026-12-25 06:04:00.132 Df Lull[20847:104c4] [com.apple.network:connection] [C8.1.2.1 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:start_connect @0.262s
+2026-12-25 06:04:00.144 Df Lull[20847:104bb] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client read_server_certificate
+2026-12-25 06:04:00.144 Df Lull[20847:104bb] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client read_server_certificate_verify
+2026-12-25 06:04:00.144 Df Lull[20847:104bb] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C9:1][0x1082b3c60] Performing external trust evaluation
+2026-12-25 06:04:00.144 A  Lull[20847:104bb] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.144 A  Lull[20847:104bb] (Security) SecKeyCopyAttributes
+2026-12-25 06:04:00.144 A  Lull[20847:104bb] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.146 Df Lull[20847:104bb] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C9:1][0x1082b3c60] Asyncing for external verify block
+2026-12-25 06:04:00.147 Df Lull[20847:104bb] [com.apple.CFNetwork:Default] Connection 8: asked to evaluate TLS Trust
+2026-12-25 06:04:00.148 Df Lull[20847:104bb] [com.apple.CFNetwork:Default] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> auth completion disp=1 cred=0x0
+2026-12-25 06:04:00.148 Df Lull[20847:104bb] [com.apple.securityd:trust] (Trust 0x13a4c5800) No pending evals, starting
+2026-12-25 06:04:00.148 A  Lull[20847:104bb] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:04:00.149 Df Lull[20847:104bb] [com.apple.xpc:connection] [0x1356f4500] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:04:00.161 Df Lull[20847:104bb] [com.apple.securityd:trust] (Trust 0x13a4c5800) Completed async eval kickoff
+2026-12-25 06:04:00.173 Df Lull[20847:104bf] [com.apple.securityd:trust] (Trust 0x13a4c5800) trustd returned 4
+2026-12-25 06:04:00.173 Df Lull[20847:104bf] [com.apple.CFNetwork:Default] System Trust Evaluation yielded status(0)
+2026-12-25 06:04:00.173 Df Lull[20847:104bf] [com.apple.securityd:trust] (Trust 0x13a4c55c0) No pending evals, starting
+2026-12-25 06:04:00.173 A  Lull[20847:104bf] (Security) SecTrustEvaluateIfNecessaryFastAsync
+2026-12-25 06:04:00.180 Df Lull[20847:104bf] [com.apple.xpc:connection] [0x10824f340] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:04:00.181 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(1, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+2026-12-25 06:04:00.181 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9200 - [PID=20933] WebProcessProxy::sendPrepareToSuspend: isSuspensionImminent=0
+2026-12-25 06:04:00.181 Df Lull[20847:10443] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(843)::hideContentUntilPendingUpdate
+2026-12-25 06:04:00.182 Df Lull[20847:104bf] [com.apple.securityd:trust] (Trust 0x13a4c55c0) Completed async eval kickoff
+2026-12-25 06:04:00.182 Df Lull[20847:104bf] [com.apple.xpc:connection] [0x1356f4500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:00.183 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933]: [sessionID=1] WebProcess::prepareToSuspend: isSuspensionImminent=0, remainingRunTime=0.002538s
+2026-12-25 06:04:00.183 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933]: [sessionID=1] WebProcess::freezeAllLayerTrees: WebProcess is freezing all layer trees
+2026-12-25 06:04:00.183 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933]: [webPageID=841] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=4, new=4, old=0)
+2026-12-25 06:04:00.183 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933]: [sessionID=1] WebProcess::destroyRenderingResources: took 0.07ms
+2026-12-25 06:04:00.183 E  Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933] 0x10d060100 - [sessionID=1] WebProcess::updateFreezerStatus: isFreezable=1, error=-1
+2026-12-25 06:04:00.183 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933]: [sessionID=1] WebProcess::markAllLayersVolatile:
+2026-12-25 06:04:00.184 Df Lull[20847:104fc] [com.apple.WebKit:Layers] WebContent[20933]: [webPageID=841] WebPage::markLayersVolatile
+2026-12-25 06:04:00.184 Df Lull[20847:104fc] [com.apple.WebKit:Layers] WebContent[20933] 0x1045f4008 - [webPageID=841] WebPage::markLayersVolatile: Succeeded in marking layers as volatile
+2026-12-25 06:04:00.184 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933] 0x10d060100 - [sessionID=1] WebProcess::markAllLayersVolatile: Successfuly marked layers as volatile for webPageID=841
+2026-12-25 06:04:00.184 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933]: [sessionID=1] WebProcess::prepareToSuspend: Process is ready to suspend
+2026-12-25 06:04:00.184 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::processReadyToSuspend: Updating process assertion to allow suspension
+2026-12-25 06:04:00.184 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::setThrottleState: Updating process assertion type to 0 (foregroundActivities=0, backgroundActivities=0)
+2026-12-25 06:04:00.185 Df Lull[20847:10443] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Suspended
+2026-12-25 06:04:00.185 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::clearAssertion:
+2026-12-25 06:04:00.185 Df Lull[20847:10443] [com.apple.WebKit:Process] 0x1130d9200 - [PID=20933] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-25 06:04:00.185 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9200 - [PID=20933] WebProcessProxy::didChangeThrottleState: type=0
+2026-12-25 06:04:00.185 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9200 - [PID=20933] WebProcessProxy::didChangeThrottleState(Suspended) Release all assertions for network process
+2026-12-25 06:04:00.185 Df Lull[20847:104bb] [com.apple.WebKit:ProcessSuspension] 0x113178600 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess NearSuspended Assertion' for process with PID=20933
+2026-12-25 06:04:00.185 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933] 0x10d060100 - [sessionID=1] WebProcess::releaseMemory: BEGIN
+2026-12-25 06:04:00.186 Df Lull[20847:104bb] [com.apple.WebKit:ProcessSuspension] 0x113178600 - ProcessAssertion() Successfully granted capability
+2026-12-25 06:04:00.190 Df Lull[20847:104bf] [com.apple.securityd:trust] (Trust 0x13a4c55c0) trustd returned 4
+2026-12-25 06:04:00.190 Df Lull[20847:104fc] [com.apple.WebKit:MemoryPressure] WebContent[20933] Memory pressure relief: Total: res = 12648448/11632640/-1015808, res+swap = 14326080/13310272/-1015808
+2026-12-25 06:04:00.190 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130d9290 - [PID=20933] ProcessThrottler::clearAssertion: Releasing near-suspended assertion
+2026-12-25 06:04:00.190 Df Lull[20847:104fc] [com.apple.WebKit:ProcessSuspension] WebContent[20933] 0x10d060100 - [sessionID=1] WebProcess::releaseMemory: END
+2026-12-25 06:04:00.190 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x113178600 - ~ProcessAssertion: Releasing process assertion 'WebProcess NearSuspended Assertion' for process with PID=20933
+2026-12-25 06:04:00.191 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Suspended assertion for process with PID=0 was invalidated
+2026-12-25 06:04:00.191 Df Lull[20847:104bf] [com.apple.CFNetwork:Default] Connection 8: TLS Trust result 0
+2026-12-25 06:04:00.192 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C9:1][0x1082b3c60] Returning from external verify block with result: true
+2026-12-25 06:04:00.192 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C9:1][0x1082b3c60] Certificate verification result: OK
+2026-12-25 06:04:00.192 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client read_server_finished
+2026-12-25 06:04:00.192 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client send_end_of_early_data
+2026-12-25 06:04:00.193 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+2026-12-25 06:04:00.193 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client send_client_certificate
+2026-12-25 06:04:00.193 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client complete_second_flight
+2026-12-25 06:04:00.193 A  Lull[20847:104bf] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.193 A  Lull[20847:104bf] (Security) SecKeyCopyAttributes
+2026-12-25 06:04:00.193 A  Lull[20847:104bf] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.193 A  Lull[20847:104bf] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.194 A  Lull[20847:104bf] (Security) SecKeyCopyAttributes
+2026-12-25 06:04:00.194 A  Lull[20847:104bf] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.194 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS 1.3 client done
+2026-12-25 06:04:00.194 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS client finish_client_handshake
+2026-12-25 06:04:00.194 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C9:1][0x1082b3c60] Client handshake state: TLS client done
+2026-12-25 06:04:00.195 Df Lull[20847:104bf] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C9:1][0x1082b3c60] Client handshake done
+2026-12-25 06:04:00.195 A  Lull[20847:104bf] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.195 A  Lull[20847:104bf] (Security) SecKeyCopyAttributes
+2026-12-25 06:04:00.195 A  Lull[20847:104bf] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.196 Df Lull[20847:104bf] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C9:1][0x1082b3c60] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(218ms) flight_time(109ms) rtt(72ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:04:00.196 Df Lull[20847:104bf] [com.apple.network:connection] nw_flow_connected [C9 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:04:00.197 Df Lull[20847:104bf] [com.apple.network:connection] [C9 IPv4#a9acc005:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.245s
+2026-12-25 06:04:00.197 Df Lull[20847:104bf] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C9] reporting state ready
+2026-12-25 06:04:00.197 Df Lull[20847:104bf] [com.apple.xpc:connection] [0x10824f340] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:00.198 Df Lull[20847:104bf] [com.apple.network:quic] quic_pmtud_restart [C8.1.1.1:2] [-f429f308067df261] PMTUD enabled, max PMTU: 1500, header size: 28, current PMTU 1228
+2026-12-25 06:04:00.198 Df Lull[20847:104bf] [com.apple.network:quic] quic_crypto_tls_ready_inner [C8.1.1.1:2] [-f429f308067df261] QUIC connection established in 255.974 ms, RTT 70.79 ms
+2026-12-25 06:04:00.198 Df Lull[20847:104bf] [com.apple.network:connection] nw_flow_connected [C8.1.1.1 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Transport protocol connected (quic-connection)
+2026-12-25 06:04:00.198 Df Lull[20847:104bf] [com.apple.network:connection] [C8.1.1.1 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_transport @0.329s
+2026-12-25 06:04:00.199 Df Lull[20847:104bf] [com.apple.network:connection] nw_flow_connected [C8.1.1.1 IPv4#a9acc005:443 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (CFNetworkConnection-1663530262)
+2026-12-25 06:04:00.200 Df Lull[20847:104bf] [com.apple.network:connection] [C8.1.1.1 IPv4#a9acc005:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.330s
+2026-12-25 06:04:00.200 Df Lull[20847:104bf] [com.apple.network:connection] [C8.1.1 Hostname#e63389d1:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.330s
+2026-12-25 06:04:00.201 Df Lull[20847:104bf] [com.apple.network:connection] [C8.1 Hostname#e63389d1:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.331s
+2026-12-25 06:04:00.205 Df Lull[20847:104bf] [com.apple.network:connection] nw_flow_connected [C8 IPv4#a9acc005:443 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+2026-12-25 06:04:00.206 Df Lull[20847:104bf] [com.apple.network:connection] [C8 IPv4#a9acc005:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.336s
+2026-12-25 06:04:00.206 Df Lull[20847:104bf] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C8] reporting state ready
+2026-12-25 06:04:00.207 E  Lull[20847:104bf] [com.apple.network:] nw_protocol_instance_set_output_handler Not calling remove_input_handler on 0x13a467a00:socket
+2026-12-25 06:04:00.208 Df Lull[20847:104bf] [com.apple.network:quic] quic_migration_path_event_block_invoke [C8.1.1.1:2] [-f429f308067df261] path 56791f80e8df8f1a over en0 received event established
+2026-12-25 06:04:00.208 Df Lull[20847:104bf] [com.apple.network:quic] quic_migration_evaluate_primary [C8.1.1.1:2] [-f429f308067df261] promoted path 0x13a538000 over en0 to primary
+2026-12-25 06:04:00.208 Df Lull[20847:104bf] [com.apple.network:] nw_protocol_instance_report_ready [C8.1.1.1:2] Calling notify with interface en0 for flow_registration CE9C7513-0443-49F7-ACF7-97C6CC604A3A
+2026-12-25 06:04:00.209 Df Lull[20847:104bf] [com.apple.network:connection] [C8.1.1.1 IPv4#a9acc005:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.339s, uuid: 83597755-2794-48CC-A1CE-249FA934DA4D
+2026-12-25 06:04:00.209 Df Lull[20847:104bf] [com.apple.network:connection] [C8.1.1 Hostname#e63389d1:443 ready resolver (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.340s, uuid: 053D6321-B1A8-4339-B5C2-3B4E02B0C765
+2026-12-25 06:04:00.210 Df Lull[20847:104bf] [com.apple.network:connection] [C8.1 Hostname#e63389d1:443 ready transform (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.340s, uuid: 9E0D74A7-E2A7-41DD-AFB4-0F0AA9EF7F8A
+2026-12-25 06:04:00.210 Df Lull[20847:104bf] [com.apple.network:connection] [C8 IPv4#a9acc005:443 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: path:migrated @0.340s, uuid: 9E0D74A7-E2A7-41DD-AFB4-0F0AA9EF7F8A
+2026-12-25 06:04:00.211 Df Lull[20847:104bf] [com.apple.network:quic] quic_stream_create_inbound [C8.1.1.1:2] [-f429f308067df261] creating inbound stream 3
+2026-12-25 06:04:00.211 Df Lull[20847:104bf] [com.apple.network:quic] quic_migration_evaluate [C8.1.1.1:2] [-f429f308067df261] evaluating path migration
+2026-12-25 06:04:00.212 Df Lull[20847:104bf] [com.apple.network:quic] quic_migration_evaluate_block_invoke [C8.1.1.1:2] [-f429f308067df261] path 56791f80e8df8f1a state validated (0), ifname en0, primary? 1, initial? 1, fallback? 0, preferred? 0 lossy? 0
+2026-12-25 06:04:00.212 Df Lull[20847:104bf] [com.apple.network:quic] quic_migration_evaluate [C8.1.1.1:2] [-f429f308067df261] current path is usable, no strong fallback or we are probing
+2026-12-25 06:04:00.212 Df Lull[20847:104bf] [com.apple.CFNetwork:Default] Connection 8: connected successfully
+2026-12-25 06:04:00.212 E  Lull[20847:104bf] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C8] Connection has no local endpoint
+2026-12-25 06:04:00.212 Df Lull[20847:104bf] [com.apple.CFNetwork:Default] Connection 8: TLS handshake complete
+2026-12-25 06:04:00.213 E  Lull[20847:104bf] [com.apple.network:connection] nw_connection_copy_connected_local_endpoint_block_invoke [C8] Connection has no local endpoint
+2026-12-25 06:04:00.213 Df Lull[20847:104bf] [com.apple.CFNetwork:Default] Connection 8: ready C(N) E(N)
+2026-12-25 06:04:00.214 Df Lull[20847:104bf] [com.apple.network:connection] [C8] event: client:connection_reused @0.344s
+2026-12-25 06:04:00.216 Df Lull[20847:104bf] [com.apple.CFNetwork:Default] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> now using Connection 8
+2026-12-25 06:04:00.216 Df Lull[20847:104bf] [com.apple.cfnetwork:h3stream] 0x13a539dd8 ID=0 Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> sent request, body N 0
+2026-12-25 06:04:00.258 A  Lull[20847:104bc] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.258 A  Lull[20847:104bc] (Security) SecKeyCopyAttributes
+2026-12-25 06:04:00.258 A  Lull[20847:104bc] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.258 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C9:1][0x1082b3c60] Asyncing for session update block
+2026-12-25 06:04:00.258 A  Lull[20847:104bc] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.258 A  Lull[20847:104bc] (Security) SecKeyCopyAttributes
+2026-12-25 06:04:00.258 A  Lull[20847:104bc] (Security) SecKeyCopyPublicBytes
+2026-12-25 06:04:00.258 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_new_session_handler(1771) [C9:1][0x1082b3c60] Asyncing for session update block
+2026-12-25 06:04:00.259 Df Lull[20847:104bc] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C9:1][0x1082b3c60] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(h3) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(218ms) flight_time(109ms) rtt(72ms) write_stalls(0) read_stalls(7) pake(0x0000)]
+2026-12-25 06:04:00.259 Df Lull[20847:104bc] [com.apple.network:connection] nw_flow_connected [C9 IPv4#a9acc005:443 ready socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+2026-12-25 06:04:00.264 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C9:1][0x1082b3c60] Returning from session update block
+2026-12-25 06:04:00.265 Df Lull[20847:104bc] [com.apple.network:boringssl] boringssl_context_new_session_handler_block_invoke(1774) [C9:1][0x1082b3c60] Returning from session update block
+2026-12-25 06:04:00.322 Df Lull[20847:104bd] [com.apple.network:quic] quic_stream_create_inbound [C8.1.1.1:2] [-f429f308067df261] creating inbound stream 7 (out of order)
+2026-12-25 06:04:00.323 Df Lull[20847:104bd] [com.apple.network:quic] quic_stream_create_inbound [C8.1.1.1:2] [-f429f308067df261] creating inbound stream 11
+2026-12-25 06:04:00.323 Df Lull[20847:104bd] [com.apple.cfnetwork:h3stream] 0x13a539dd8 ID=0 Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> received response, status 200 content K
+2026-12-25 06:04:00.323 A  Lull[20847:104bd] (Security) SecTrustEvaluateIfNecessary
+2026-12-25 06:04:00.323 Df Lull[20847:104bd] [com.apple.xpc:connection] [0x10824e1c0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+2026-12-25 06:04:00.327 Df Lull[20847:104bd] [com.apple.xpc:connection] [0x10824e1c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:00.327 Df Lull[20847:104bd] [com.apple.CFNetwork:Default] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> response ended
+2026-12-25 06:04:00.327 Df Lull[20847:104bd] [com.apple.network:connection] [C8] event: client:connection_idle @0.458s
+2026-12-25 06:04:00.328 Df Lull[20847:104bd] [com.apple.CFNetwork:Default] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> done using Connection 8
+2026-12-25 06:04:00.328 Df Lull[20847:104bd] [com.apple.CFNetwork:Summary] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> summary for task success {transaction_duration_ms=764, response_status=200, connection=8, protocol="h3", domain_lookup_duration_ms=26, connect_duration_ms=264, secure_connection_duration_ms=255, private_relay=false, request_start_ms=652, request_duration_ms=0, response_start_ms=759, response_duration_ms=4, request_bytes=1398, request_throughput_kbps=23848, response_bytes=325, response_throughput_kbps=528, cache_hit=false}
+2026-12-25 06:04:00.328 Df Lull[20847:104bd] [com.apple.CFNetwork:Default] Task <D214386A-2BAB-45A2-83B6-6C6E91698C28>.<2> finished successfully
+2026-12-25 06:04:00.328 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 3
+2026-12-25 06:04:00.328 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Ending task with identifier 3 and description: <_UIBackgroundTaskInfo: 0x135700a00>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1000 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x13a46d110>
+2026-12-25 06:04:00.328 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x1356f2300> (used by background task with identifier 3: <_UIBackgroundTaskInfo: 0x135700a00>: taskID = 3, taskName = com.google.backgroundPing, creationTime = 1000 (elapsed = 0))
+2026-12-25 06:04:00.329 Df Lull[20847:10443] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x1356f2300> for task identifier: 3
+2026-12-25 06:04:00.400 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1131480e0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 06:04:00.401 Df Lull[20847:10443] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 20915
+2026-12-25 06:04:00.401 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec240 - [PID=20915, throttler=0x1130d8150] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 06:04:00.643 Df Lull[20847:104fc] [com.apple.Accessibility:AXCommon] WebContent[20933] Read Per-App on Init: Smart invert = (null)
+2026-12-25 06:04:00.816 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [pageID=46, frameID=4294967299, resourceID=115] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-25 06:04:00.816 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20929]: [pageID=46, frameID=4294967299, resourceID=115 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-25 06:04:00.816 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=115] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-25 06:04:00.816 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=115] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-25 06:04:00.816 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=115] WebResourceLoader::WebResourceLoader
+2026-12-25 06:04:00.836 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=115] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:04:00.836 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=115] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:04:00.836 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20929]: [webPageID=46, frameID=4294967299, resourceID=115] WebResourceLoader::didFinishResourceLoad: (length=42)
+2026-12-25 06:04:00.836 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20929]: [pageID=46, frameID=4294967299, resourceID=115 SubResourceLoader::didFinishLoading
+2026-12-25 06:04:00.890 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=101] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-25 06:04:00.909 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=101] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-25 06:04:01.090 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x113178480 - ~ProcessAssertion: Releasing process assertion 'WebProcess Foreground Assertion' for process with PID=20933
+2026-12-25 06:04:01.090 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Foreground assertion for process with PID=0 was invalidated
+2026-12-25 06:04:01.187 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x113178540 - ~ProcessAssertion: Releasing process assertion 'WebProcess Background Assertion' for process with PID=20933
+2026-12-25 06:04:01.187 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+2026-12-25 06:04:01.333 Df Lull[20847:104fc] [com.apple.WebKit:Network] WebContent[20927]: [webPageID=31, frameID=4294967298, resourceID=101] WebResourceLoader::didFinishResourceLoad: (length=2244210)
+2026-12-25 06:04:01.333 Df Lull[20847:104fc] [com.apple.WebKit:ResourceLoading] WebContent[20927]: [pageID=31, frameID=4294967298, resourceID=101 SubResourceLoader::didFinishLoading
+2026-12-25 06:04:01.436 Df Lull[20847:10443] [com.apple.WebKit:Loading] 0x1083b2318 - [pageProxyID=30, webPageID=31, PID=20927] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=0.160 firstMeaningfulPaint=0.192 domContentLoaded=0.164 loadEvent=0.164 subresourcesFinished=2.489
+2026-12-25 06:04:01.597 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20927] 0x106a9c008 - [webPageID=31] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:04:01.665 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec0c0 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:04:01.717 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec0c0 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:04:01.718 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20927] 0x106a9c008 - [webPageID=31] WebPage::runJavaScriptInFrameInScriptWorld: frameID=0
+2026-12-25 06:04:01.719 Df Lull[20847:104fc] [com.apple.WebKit:Process] WebContent[20927] 0x106a9c008 - [webPageID=31] WebPage::runJavaScriptInFrameInScriptWorld: Request to run JavaScript succeeded
+2026-12-25 06:04:01.719 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec0c0 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-25 06:04:02.018 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x113148150 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 06:04:02.019 Df Lull[20847:10443] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 20927
+2026-12-25 06:04:02.019 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec390 - [PID=20927, throttler=0x1130d8710] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 06:04:02.471 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1131481c0 NavigationState is releasing background process assertion because a page load completed
+2026-12-25 06:04:02.471 Df Lull[20847:10443] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 20929
+2026-12-25 06:04:02.471 Df Lull[20847:10443] [com.apple.WebKit:ProcessSuspension] 0x1130ec510 - [PID=20929, throttler=0x1130d8cd0] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-25 06:04:07.400 Df Lull[20847:104fc] [com.apple.WebKit:PerformanceLogging] WebContent[20915]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 22862464 bytes of memory after the page load.
+2026-12-25 06:04:08.421 Df Lull[20847:104bb] [com.apple.xpc:connection] [0x1354a2440] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:04:08.421 Df Lull[20847:104bb] [com.apple.xpc:connection] [0x1354a2440] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:09.012 Df Lull[20847:104fc] [com.apple.WebKit:PerformanceLogging] WebContent[20927]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 82975552 bytes of memory after the page load.
+2026-12-25 06:04:09.468 Df Lull[20847:104fc] [com.apple.WebKit:PerformanceLogging] WebContent[20929]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 39819904 bytes of memory after the page load.
+2026-12-25 06:04:10.163 Df Lull[20847:104c3] [com.apple.xpc:connection] [0x10824e1c0] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:04:10.169 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20915] [0x106a04140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:04:10.170 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20927] [0x106b24140] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:04:10.170 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20929] [0x108e24000] activating connection: mach=true listener=false peer=false name=com.apple.webinspector
+2026-12-25 06:04:10.662 Df Lull[20847:104eb] [com.apple.xpc:connection] [0x10824e1c0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:04:10.662 Df Lull[20847:104eb] [com.apple.xpc:connection] [0x10824e1c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:10.662 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20927] [0x106b24140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:04:10.662 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20927] [0x106b24140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:10.664 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20929] [0x108e24000] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:04:10.664 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20929] [0x108e24000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:10.665 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20915] [0x106a04140] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-25 06:04:10.665 Df Lull[20847:104fc] [com.apple.xpc:connection] WebContent[20915] [0x106a04140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-25 06:04:12.400 Df Lull[20847:104fc] [com.apple.WebKit:PerformanceLogging] WebContent[20915]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.5% CPU after the page load.
+2026-12-25 06:04:14.016 Df Lull[20847:104fc] [com.apple.WebKit:PerformanceLogging] WebContent[20927]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.8% CPU after the page load.
+2026-12-25 06:04:14.469 Df Lull[20847:104fc] [com.apple.WebKit:PerformanceLogging] WebContent[20929]: PerformanceMonitor::measurePostLoadCPUUsage: Process was using 0.1% CPU after the page load.

@@ -1,0 +1,21 @@
+[wk] sockets ['/private/var/tmp/com.apple.launchd.nbhl6HzcLP/com.apple.webinspectord_sim.socket', '/private/var/tmp/com.apple.launchd.au4N1ydIHS/com.apple.webinspectord_sim.socket']
+[wk] -> _rpc_reportIdentifier: {'WIRConnectionIdentifierKey': 'C02E56C5-232F-4CC9-A52F-B463575BBA69'}
+[wk] -> _rpc_getConnectedApplications: {'WIRConnectionIdentifierKey': 'C02E56C5-232F-4CC9-A52F-B463575BBA69'}
+[wk] using /private/var/tmp/com.apple.launchd.nbhl6HzcLP/com.apple.webinspectord_sim.socket
+[wk] <- _rpc_reportCurrentState:
+[wk] <- _rpc_reportConnectedApplicationList: {'WIRApplicationDictionaryKey': {'PID:13655': {'WIRApplicationIconKey': b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00L\x00\x00\x00L\x08\x06\x00\x00\x00\xc7\x97Q+\x00\x00\x00\x01sRGB\x00\xae\xce\x1c\xe9\x00\x00\x008eXIfMM\x00*\x00\x00\x00\x08\x00\x01\x87i\x00\x04\x00\x00\x00\x01\x00\x00\x00\x1a\x00\x00\x00\x00\x00\x02\xa0\x02\x00\x04\x00\x00\x00\x01\x00\x00\x00L\xa0\x03\x00\x04\x00\x00\x00\x01\
+[wk] -> _rpc_forwardGetListing: {'WIRApplicationIdentifierKey': 'PID:20847', 'WIRConnectionIdentifierKey': 'C02E56C5-232F-4CC9-A52F-B463575BBA69'}
+[wk] <- _rpc_reportConnectedDriverList: {'WIRDriverDictionaryKey': {}}
+[wk] <- _rpc_reportConnectedApplicationList: {'WIRApplicationDictionaryKey': {'PID:13655': {'WIRApplicationIconKey': b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x00L\x00\x00\x00L\x08\x06\x00\x00\x00\xc7\x97Q+\x00\x00\x00\x01sRGB\x00\xae\xce\x1c\xe9\x00\x00\x008eXIfMM\x00*\x00\x00\x00\x08\x00\x01\x87i\x00\x04\x00\x00\x00\x01\x00\x00\x00\x1a\x00\x00\x00\x00\x00\x02\xa0\x02\x00\x04\x00\x00\x00\x01\x00\x00\x00L\xa0\x03\x00\x04\x00\x00\x00\x01\
+[wk] <- _rpc_applicationSentListing: {'WIRApplicationIdentifierKey': 'PID:20847', 'WIRListingKey': {'1': {'WIRTitleKey': 'Lull', 'WIRTypeKey': 'WIRTypeWebPage', 'WIRURLKey': 'tauri://localhost/', 'WIRPageIdentifierKey': 1, 'WIRHostApplicationIdentifierKey': 'PID:20847', 'WIROverrideNameKey': ''}}}
+[wk] page 1 tauri://localhost/ app PID:20847
+[wk] -> _rpc_forwardSocketSetup: {'WIRApplicationIdentifierKey': 'PID:20847', 'WIRPageIdentifierKey': 1, 'WIRSenderKey': 'B169306B-9134-45D8-AC4E-E86B7A40F5AC', 'WIRMessageDataTypeChunkSupportedKey': 0, 'WIRAutomaticallyPause': False, 'WIRConnectionIdentifierKey': 'C02E56C5-232F-4CC9-A52F-B463575BBA69'}
+[wk] <page {'method': 'Target.targetCreated', 'params': {'targetInfo': {'targetId': 'frame-4294967297', 'type': 'frame'}}}
+[wk] <page {'method': 'Target.targetCreated', 'params': {'targetInfo': {'targetId': 'page-8', 'type': 'page'}}}
+[wk] target page-8 paused False
+[wk] -> _rpc_forwardSocketData: {'WIRApplicationIdentifierKey': 'PID:20847', 'WIRPageIdentifierKey': 1, 'WIRSessionIdentifierKey': 'B169306B-9134-45D8-AC4E-E86B7A40F5AC', 'WIRSenderKey': 'B169306B-9134-45D8-AC4E-E86B7A40F5AC', 'WIRConnectionIdentifierKey': 'C02E56C5-232F-4CC9-A52F-B463575BBA69'}
+[wk] <page {'result': {}, 'id': 2}
+[wk] <page {'method': 'Target.dispatchMessageFromTarget', 'params': {'targetId': 'page-8', 'message': '{"result":{"result":{"type":"object","objectId":"{\\"injectedScriptId\\":1,\\"id\\":1}","className":"Promise","description":"Promise"},"wasThrown":false},"id":1}'}}
+[wk] -> _rpc_forwardSocketData: {'WIRApplicationIdentifierKey': 'PID:20847', 'WIRPageIdentifierKey': 1, 'WIRSessionIdentifierKey': 'B169306B-9134-45D8-AC4E-E86B7A40F5AC', 'WIRSenderKey': 'B169306B-9134-45D8-AC4E-E86B7A40F5AC', 'WIRConnectionIdentifierKey': 'C02E56C5-232F-4CC9-A52F-B463575BBA69'}
+[wk] <page {'result': {}, 'id': 4}
+[wk] <page {'method': 'Target.dispatchMessageFromTarget', 'params': {'targetId': 'page-8', 'message': '{"result":{"result":{"type":"string","value":"tauri://localhost/ complete"},"wasThrown":false},"id":3}'}}
